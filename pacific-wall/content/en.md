@@ -96,7 +96,7 @@ Rain ran down the Panera glass facing Route 1. Outside the soy-milk shop, a deli
 
 Three minutes before the beacon rolled over, the thread had already boiled out of control.
 
-Halvorsen sat in her Honda Civic in the far corner of the Crystal City underground garage with the engine shut off, her white breath fogging the inside of the windshield. On her laptop screen, a hot Hacker News thread titled `JointConArchive: Anyone actually running /coils?` had already stacked 400 replies. A Caltech postdoc had just posted a CUDA simulation screenshot: *I don't care about the treaty fanfiction, and I don't care who threw this out, but the magnetic-bottle stability equations in section 4 check out. We've been stuck on this drift term for six whole years.*
+Halvorsen sat in her Honda Civic in the far corner of the Crystal City underground garage with the engine shut off, her white breath fogging the inside of the windshield. On her laptop screen, a hot Hacker News thread titled `JointConArchive: Anyone actually running /coils?` had already stacked 400 replies. A Caltech postdoc had just posted a CUDA simulation screenshot: *I don't care about the treaty fanfiction, and I don't care who threw this out, but the magnetic-bottle stability equations in section 4 check out. We've been stuck on this coupling term for six whole years.*
 
 In a second tab, she held open the League of Entropy's public beacon gateway. She hit refresh.
 
