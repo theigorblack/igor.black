@@ -67,8 +67,6 @@ They clicked into `/verify/beacon_rounds.hex`.
 
 Inside sat five upcoming rounds of the League of Entropy's distributed quantum randomness beacon, starting at **`18:14:00 UTC`**, seventy-four minutes away. Each round listed both the aggregated 512-bit output and all fourteen raw, per-node hexadecimal shares. No model on Earth could predict them in advance. Across fourteen shielded basements from Zurich to Tokyo, Boulder to Hefei, beam splitters were firing single photons into vacuum noise, flipping a coin that did not physically exist before the second hand reached twelve. Nobody — not Washington, not Beijing, not the universe itself — knew how it would land.
 
-Except for the file on their screens.
-
 Halvorsen opened `/notes/for_the_triage_desk.txt`. 林 [Lín] opened `/notes/给初审员的信.txt` [gěi chūshěnyuán de xìn: Letter to the Triage Analyst].
 
 ```text
@@ -324,23 +322,23 @@ Analyst Halvorsen sat in the second ring of chairs against the mahogany paneling
 
 At the table, the Deputy Secretary of Defense tapped a tabbed executive summary with a Montblanc pen.
 
-"Stop calling this a trade agreement," he said, his voice tight. "Article Four draws a hard demilitarization line down the 180th Meridian. We don't even dismantle Okinawa and Guam; we hand them over turnkey, runways and drydocks intact, pull the Seventh Fleet back to Hawaii, and recognize Beijing's sovereignty over 台湾 [Táiwān] on a thirty-six-month integration schedule. Article Seven abolishes the Entity List on Day One and opens Sandia and Los Alamos to reciprocal Chinese visiting scholars."
+"They want Kadena left intact," he said, his voice tight. "Not cratered. Not stripped. Runways swept, drydocks flooded, Seventh Fleet pulled back east of the 180th Meridian, and a thirty-six-month handover of 台湾 [Táiwān]. While Chinese fellows walk through the front gate at Sandia."
 
-"Read the rest of Article Four, General," the Under Secretary of the Treasury cut in sharply, talking right over him without lifting her eyes from her tablet. "China hands over every Belt and Road deep-water port and dual-use base in Latin America, intact, keys laid on the table, lifts every rare-earth quota, and commits $800 billion in turnkey grid and rail buildout. Under the 台湾 [Táiwān] protocol, TSMC's Hsinchu and Kaohsiung fab capacity is locked by treaty into a **Joint Compute & Grid Authority** at half current market pricing. We keep the silicon, we get 400 gigawatts of modular nuclear to feed our datacenters, and the Wolf Amendment dies so MIT and Tsinghua merge into one open research mesh."
+"Turn to page eleven, General," the Under Secretary of the Treasury cut in without looking up from her tablet. "They hand over every Belt and Road port in Latin America on the exact same terms, lift every rare-earth quota, and lock TSMC's Hsinchu and Kaohsiung fabs into a joint compute authority at half market price. Plus 400 gigawatts of modular nuclear to keep our datacenters from blacking out the Midwest."
 
-"At the cost of fifteen percent of our statutory sovereignty!" Defense snapped. "A customs union. A **Pacific Mobility Pass** letting tens of thousands of Chinese engineers live and work here visa-free. A **Joint Municipal Safety Commission** plugging 深圳 [Shēnzhèn] policing software straight into Baltimore and Chicago's Flock and Palantir feeds. Mandatory Mandarin in public high schools by 2033?! Congress will burn the White House down."
+"For fifteen percent of our statutory sovereignty," Defense snapped. "Visa-free engineering passes. 深圳 [Shēnzhèn] cameras wired into Baltimore's Flock feeds. Mandatory Mandarin in public high schools by 2033? Congress will burn this building down."
 
-"Not if the bond market burns it down first," Treasury said, sliding her tablet down the polished wood. "Look at the economic annex. At three this morning we ran their 2032 sovereign-debt stress test on the Federal Reserve's own models. Their parameters are tighter than ours. Every voter with a 401(k) saw the 18:14 beacon — they know this isn't a guess. If we don't park $3 trillion in distressed debt inside the **Pacific Settlement Bank** before **Q3 2030**, the long-bond auctions fail and we get 1929 all over again. Sign it, and thirty-year mortgages drop from 8% to 4% before November."
+"Not if the bond market beats them to it," Treasury said, sliding her tablet down the polished wood so the Fed's Q3 2030 long-bond auction curve faced him. "We ran their 2032 stress test on our own models at three this morning. Their parameters are tighter than ours. Every voter with a 401(k) watched the 18:14 beacon verify — they know this isn't a guess. If we don't park $3 trillion in distressed debt inside their clearinghouse before Q3 2030, the long-bond auctions fail. Sign it, and thirty-year mortgages drop from 8% to 4% before November."
 
 The table fell so quiet a pin dropping could be heard. Somewhere down the corridor, a printer jammed and beeped.
 
 "And don't lose sleep over the Mandarin, General," Treasury added, tapping her screen dark. "Half the Senate already has its kids in immersion preschools in Bethesda."
 
-"What about the machine?" the White House Chief of Staff demanded, his eyes bloodshot. "If the containment specs are already in the dump, why the hell don't we classify the entire archive, build it secretly at Sandia, and tell Beijing to go to hell?"
+"Forget the treaty," the White House Chief of Staff cut in, his eyes bloodshot. "We have the containment blueprints in the dump. Classify the whole archive, build the ring at Sandia, and tell Beijing to go to hell."
 
-"Because we can't!" the NSA Director shot back from the far end of the table, cutting across him. "Our labs verified the physics equations, and the core phase-lock calibration module is missing, encrypted behind a two-of-two multi-signature key. It's not on the token Halvorsen turned in, and it's not in the archive. Without the people holding both halves of the key, those blueprints are a trillion-dollar paperweight."
+"We can't," the NSA Director shot back from the far end of the table. "The physics checks out, and the phase-lock calibration module is missing, encrypted behind a two-of-two multi-signature key. It's not on the token Halvorsen turned in, and it's not in the repo. Without the people holding both halves, those blueprints are a trillion-dollar paperweight."
 
-"They didn't hide," Halvorsen said from the back row. Every head turned toward the paneling. She kept her tone flat. "Appendix, page six. They left two street addresses, one in Alexandria and one in Beijing. They're waiting for us to come pick them up."
+"They didn't hide," Halvorsen said from the back row. Every head turned toward the paneling. She kept her tone flat. "Appendix, page six. Two street addresses, one in Alexandria and one in Beijing. They're waiting for pickup."
 
 ---
 
@@ -351,31 +349,31 @@ In a windowless briefing room off West Chang'an Avenue, the air hung heavy with 
 
 林 [Lín] sat in the corner chair with a blank legal pad on his knee. At dawn two officers from 国安 [Guó'ān: Ministry of State Security] had confiscated his hardware key. An hour later their laboratory confirmed the flash memory had self-zeroed right after the `18:15` beacon round.
 
-Near the head of the table, a senior PLA strategist tapped his bound Chinese copy of the treaty. "Thirty-six months, completing the integration of 台湾 [Táiwān] without losing a single soldier or arrow," he said. "The Seventh Fleet pushed east of the 180th Meridian. The Entity List abolished, unrestricted EUV lithography on Day One, and full pricing control over chip exports to Europe and Japan. This is the historical inflection point we have waited for since 1949."
+Near the head of the table, a senior PLA strategist tapped his bound Chinese copy of the treaty. "Thirty-six months, completing the integration of 台湾 [Táiwān] without losing a single soldier or arrow," he said. "Seventh Fleet east of the 180th Meridian, Entity List dead on Day One, unrestricted EUV lithography. We have waited for this inflection point since 1949."
 
-"And what are we paying for it?" a 发改委 [Fāgǎiwěi: National Development and Reform Commission] Vice Minister demanded, throwing a printed spreadsheet onto the table. "Handing over all six Latin American deep-water ports turnkey. Lifting every rare-earth and gallium export quota. Giving Wall Street preferred revenue shares in the State Grid, pooling 1.7 billion domestic medical and genomic records with the FDA, and letting American nuclear-surety inspectors walk into 绵阳 [Miányáng]. When we can clearly outlast them, why the hell would we sign such a thing?"
+"And look what they're taking out the back door," a 发改委 [Fāgǎiwěi: National Development and Reform Commission] Vice Minister shot back, throwing a printed sheet across the felt. "Wall Street voting seats on the State Grid. Six Latin American deep-water ports handed over with the cranes still bolted down. American nuclear-surety inspectors walking into 绵阳 [Miányáng]. When we can clearly outlast them, why the hell would we sign?"
 
-"Because we can't outlast them!" the Vice Minister of Finance cut across him.
+"Because we can't outlast them," the Vice Minister of Finance said, cutting across him.
 
-The room went dead still. He angled his tablet toward the uniforms. "This morning we checked the economic annex against our internal provincial ledgers. If Washington and Brussels lock down secondary sanctions in 2031, our export engine stalls completely. By late 2032, six inland provinces default in sequence on their 地方融资平台 [dìfāng róngzī píngtái: Local Government Financing Vehicles]. Not developer bonds — civil-servant salaries and municipal pensions."
+The room went dead still. He angled his tablet toward the uniforms. "We checked their economic annex against our own provincial ledgers this morning. Secondary sanctions lock in 2031, our export engine stalls, and by late 2032 six inland provinces default on their 地方融资平台 [dìfāng róngzī píngtái: Local Government Financing Vehicles]. Not developer bonds. Civil-servant payrolls and municipal pensions."
 
 The PLA strategist pressed his lips thin. "Domestic austerity, we can swallow the bitterness."
 
-"Line forty-two," Finance said, tapping the glass. "In Timeline Alpha, the 2033 bank runs force us into a diversionary military move on 台湾 [Táiwān] in 2034. The Americans don't contest the Strait head-on; they seal Malacca. Ninety days with no energy or fertilizer ships entering port. Before a single cruiser crosses the median line, we suffocate."
+"Line forty-two," Finance said, tapping the glass. "In Timeline Alpha, the 2033 bank runs force a diversionary move on 台湾 [Táiwān] in 2034. The Americans don't contest the Strait; they seal Malacca. Ninety days with no energy or fertilizer ships entering port. Before a single cruiser crosses the median line, we suffocate."
 
-"Then we simply don't move on 台湾 [Táiwān] in 2034!" the strategist shot back.
+"Then we simply don't move on 台湾 [Táiwān] in 2034."
 
-"With six provinces missing police payrolls, regional bank runs spreading from Henan to Sichuan, and the domestic stability budget itself bouncing?" Finance said coldly. "You don't get to sit still, General. Either you give the country an external crisis to rally around — and suffocate in Malacca — or the center cracks from the inside."
+"With six provinces missing police payrolls, regional bank runs spreading from Henan to Sichuan, and the stability budget itself bouncing?" Finance said coldly. "You don't get to sit still, General. Either you give the country an external crisis and suffocate in Malacca, or the center cracks from the inside."
 
-He turned the tablet back toward himself. "The **太平洋清算银行** [Tàipíngyáng Qīngsuàn Yínháng: Pacific Settlement Bank] lets us park $3 trillion in provincial debt inside a joint dollar-yuan clearinghouse, reopens the American consumer market at zero tariff, and settles 台湾 [Táiwān] without triggering a blockade. The cutoff line is **Q3 2030**."
+He turned the tablet back toward himself. "The Pacific Settlement Bank lets us park $3 trillion in provincial debt inside a joint dollar-yuan clearinghouse, reopens the American market at zero tariff, and settles 台湾 [Táiwān] without triggering a blockade. The cutoff is Q3 2030."
 
 "And the coils?" the strategist asked, his voice dropping.
 
-"Needs two keys to unlock," a 国安 [Guó'ān: State Security] deputy director said from the door. "We can't build it without Virginia's half."
+"Two-of-two lock," a 国安 [Guó'ān: State Security] deputy director said from the door. "Useless without Virginia's half."
 
-"Even if we had both keys, we can't fabricate the superconducting windings without ASML's high-NA tools," 林 [Lín] said from the corner. Every uniform turned toward him. "Appendix B, section nine. And page six lists an address two kilometers north of Xueyuan Road — she's waiting for pickup."
+"Even with both keys, we can't wind the superconducting coils without ASML's high-NA tools," 林 [Lín] said from the corner. Every uniform turned toward him. "Appendix B, section nine. And page six lists an address two kilometers north of Xueyuan Road. She's waiting for pickup."
 
-In the corner, 林 [Lín] looked back down at his pad, wrote *Q3 2030* in the margin, and underlined it twice. Both capitals had intelligence teams staring at the other's debt curves; neither wanted to admit they were signing the same hospice chart.
+In the corner, 林 [Lín] looked back down at his pad, wrote *Q3 2030* in the margin, and underlined it twice.
 
 ---
 
@@ -401,7 +399,7 @@ Through the one-way glass, the American Evangelist looked even smaller under the
 
 Beside Halvorsen in the dark observation room, the NSA Director held an open manila folder. A forensic pathologist from Walter Reed, summoned under a top-secret NDA three hours earlier, tapped a glossy black-and-white X-ray clipped to the left side.
 
-"Carbon-14 isotope ratios in his molar enamel and femur cortex," she said, her voice tight. "Atmospheric decay curves don't lie. Either he breathed air from the early 2040s for fourteen full years, or someone has mastered a method to rewrite human bone chemistry cell by cell."
+"Carbon-14 isotope ratios in his molar enamel and femur cortex," she said, her voice tight. "Atmospheric decay curves don't lie. Either he breathed air from the early 2040s for fourteen full years, or someone has mastered a method to rewrite human bone chemistry cell by cell. There are also pale IV-port scars in both inner elbows and dense micro-callusing along his lumbar muscles, like he spent a decade flat on his back wired to a closed-loop nutrient rig and electrical stimulators."
 
 "What about that scar?" the Director asked.
 
@@ -500,9 +498,9 @@ In Sichuan, the Chief Engineer's thumb halted above the glass.
 
 The Lt. Col. stared at the pale glow of the screen. Outside his window, the Sandia ridge had vanished completely into the black winter night.
 
-`[ABQ]: And after the treaty falls through?`
+`[ABQ]: And after it falls through?`
 
-`[MY]: Afterward, you stay on your side of the Pacific. We stay on ours.`
+`[MY]: Then we go back to pointing rifles at each other from opposite shores. At least we will know whose finger is on the trigger.`
 
 ---
 
@@ -580,17 +578,17 @@ In Albuquerque, the Lt. Col. muted the mess-hall television and walked out into 
 
 Four months after the zero-tariff window opened, the Port of Oakland was filled with the roar of diesel generators, its concrete still wet from a morning squall. Behind the third-floor glass of the Port of Oakland's new Joint Implementation & Customs Oversight Desk, Halvorsen watched a row of freshly painted yellow automated gantry cranes, shipped whole from 宁波 [Níngbō], lift forty-foot containers off a JointCon-line freighter and set them onto waiting Union Pacific flatcars.
 
-Beyond the port fence, West Oakland was already unrecognizable. The underpasses still carried their old murals alongside new JointCon-funded ones — an American lineman and a Chinese grid engineer shoulder to shoulder beneath power towers, eyes fixed on a shared Pacific horizon, not a single fresh stroke of graffiti over them. Beside them, a fresh bilingual municipal stencil sat cleanly on the concrete retaining wall: *WEST OAKLAND SECTOR 4 / 西奥克兰第四片区 [Xī Àokèlán Dì-sì Piànqū] — 24/7 JOINT TELEMETRY ACTIVE / 全天候联合遥测运行中 [Quántiānhòu Liánhé Yáocè Yùnxíng Zhōng]*. Along blocks that a year earlier had reeked of fresh human urine and feces, steel frames were rising for joint biotech labs, and kids kicked a soccer ball down a clean sidewalk under the eyes of pole-mounted 深圳 [Shēnzhèn] optical sensors. Half the people who used to sleep under the I-880 overpass were now medicated through the new 国药 [Guóyào: Sinopharm -- China's state-owned pharma giant, supplying US clinics at bulk-procurement prices]-bankrolled free public-health clinics and pulling shifts on the container docks; nobody asked too loudly which Central Valley stabilization facility had taken in the other half who refused intake. The price showed up in heavier ways than a throttled meme or a dead Tiananmen link. A longshoreman who tried to call an unauthorized dockside slowdown over the automated cranes found his checking account frozen under the infrastructure-order statute before his shift ended; a housing organizer's transit card and phone both went dead after two pole cameras logged her at an unpermitted rally in Frank Ogawa Plaza. Nobody in the Bay had time to care — not with PG&E bills cut in half, 台湾 [Táiwān] compute selling at half price, and union rail crews under Chinese contractors on pace to finish a two-hour high-speed rail line to Los Angeles in two years. Political dissidence was already a declining American commodity.
+Beyond the port fence, West Oakland was already unrecognizable. The underpasses still carried their old murals alongside new JointCon-funded ones — an American lineman and a Chinese grid engineer shoulder to shoulder beneath power towers, eyes fixed on a shared Pacific horizon, not a single fresh stroke of graffiti over them. Beside them, a fresh bilingual municipal stencil sat cleanly on the concrete retaining wall: *WEST OAKLAND SECTOR 4 / 西奥克兰第四片区 [Xī Àokèlán Dì-sì Piànqū] — 24/7 JOINT TELEMETRY ACTIVE / 全天候联合遥测运行中 [Quántiānhòu Liánhé Yáocè Yùnxíng Zhōng]*. Along blocks that a year earlier had reeked of fresh human urine and feces, steel frames were rising for joint biotech labs, and kids kicked a soccer ball down a clean sidewalk under the eyes of pole-mounted 深圳 [Shēnzhèn] optical sensors. Half the people who used to sleep under the I-880 overpass were now medicated through the new 国药 [Guóyào: Sinopharm -- China's state-owned pharma giant, supplying US clinics at bulk-procurement prices]-bankrolled free public-health clinics and pulling shifts on the container docks; nobody asked too loudly which Central Valley stabilization facility had taken in the other half who refused intake. The price showed up in heavier ways than a throttled meme or a dead Tiananmen link. A longshoreman who tried to call an unauthorized dockside slowdown over the automated cranes found his checking account frozen under the infrastructure-order statute before his shift ended; a housing organizer's transit card and phone both went dead after two pole cameras logged her at an unpermitted rally in Frank Ogawa Plaza. Few in the Bay had time to care — not with PG&E bills cut in half, 台湾 [Táiwān] compute selling at half price, and union rail crews under Chinese contractors on pace to finish a two-hour high-speed rail line to Los Angeles in two years. Political dissidence was already a declining American commodity.
 
-Her desk monitor was split in two. On the left: customs manifests for the zero-tariff industrial freight corridor running east from Oakland through Nevada to New Mexico. On the right: a live video link to an identical all-glass office in Shanghai, where 林 [Lín] sat at midnight local time cupping a lukewarm paper cup of green tea.
+Her desk monitor was split in two. On the left: customs manifests for the zero-tariff industrial freight corridor running east from Oakland through Nevada to New Mexico. On the right: a live video link to an identical all-glass office in Shanghai, where 林 [Lín] sat at midnight local time tapping a pen tip against a blank legal pad.
 
-"Your people on the Commerce desk still haven't cleared that rare-earth batch bound for Idaho," 林 [Lín] said, tapping his pen tip against his desk. "My director suspects you're dragging your feet on purpose."
+"Your people on the Commerce desk still haven't cleared that rare-earth batch bound for Idaho," 林 [Lín] said. "My director suspects you're dragging your feet on purpose."
 
-"Tell your director our filing system is still from 2004, and half the division walked out in June," Halvorsen said, scrolling down a manifest table. "Nobody is dragging anything on purpose. Since July, container throughput at Oakland has jumped 300%."
+"Tell your director our filing system is still from 2004, and half the division walked out in June," Halvorsen said, scrolling down a manifest table. "Nobody is dragging anything on purpose. Since July, container throughput at Oakland has jumped 300%. And they just froze a longshoreman's checking account before his shift even ended because he called a slowdown over the Ningbo cranes."
 
-林 [Lín] let out a dry laugh. "Same on this side. Half the customs officers in Shanghai are still flipping through binders trying to sort out which export-control codes survived May 14."
+林 [Lín] didn't look up from his ledger, barely registering the account freeze. "Same chaos on this side. Half the customs officers in Shanghai are still flipping through binders trying to sort out which export-control codes survived May 14, and Wall Street just took two voting seats on the State Grid's revenue board and hiked peak-hour rates in Sichuan by forty percent."
 
-Across four months of daily compliance calls, the two of them had settled into an easy, understated truce. Neither brought up the underground garage, nor the fourteen laboratories, nor the two Evangelists still held in basement suites at Fort Meade and Beijing awaiting final treaty ratification. They spoke only of manifests, tonnage, and yield tables. Inside two bureaucratic machines busy congratulating themselves, speaking with someone who simply wanted the ledger to balance was itself a kind of relief.
+Halvorsen paused a half-second over her keyboard, catching the exact shape of what rattled him versus what rattled her, and let it pass. Across four months of daily compliance calls, the two of them had settled into an easy, understated truce. Neither brought up the underground garage, nor the fourteen laboratories, nor the two Evangelists still held in basement suites at Fort Meade and Beijing awaiting final treaty ratification. They spoke only of manifests, tonnage, and yield tables. Inside two bureaucratic machines busy congratulating themselves, speaking with someone who simply wanted the ledger to balance was itself a kind of relief.
 
 "How are things on the 绵阳 [Miányáng] side?" Halvorsen lifted her eyes from the spreadsheet.
 
@@ -608,7 +606,7 @@ She clicked to the next page of the Oakland freight log: 1,200 flatcars bound fo
 
 **November 12, 2031 -- 绵阳 [Miányáng], Sichuan Province**
 
-Eighteen months after Honolulu, the barbed wire around 科学城 [Kēxuéchéng: Science City] still stood, though nobody checked passes at the east gate the old way anymore. Every morning at 7:30, a white electric shuttle carrying twelve American nuclear-surety fellows rolled straight through the checkpoint on their **太平洋通行证** [Tàipíngyáng Tōngxíngzhèng: Pacific Mobility Pass, JointCon's Tier-1 STEM visa], the sentries waving them past without lifting their heads.
+Eighteen months after Honolulu, the barbed wire around 科学城 [Kēxuéchéng: Science City] still stood, though the east gate no longer checked passes the old way. Every morning at 7:30, a white electric shuttle carrying twelve American nuclear-surety fellows rolled straight through the checkpoint on their **太平洋通行证** [Tàipíngyáng Tōngxíngzhèng: Pacific Mobility Pass, JointCon's Tier-1 STEM visa], the sentries waving them past without lifting their heads.
 
 Inside the eastern valley, the Annex C deep-bedrock ring was already eighty meters down into the granite. Chinese tunnel-boring crews and Sandia seismic engineers shared the same prefabricated canteen, eating chili-oil noodles beside protein bars while their bone-conduction earpieces translated vulgar imperial-versus-metric arguments into flat, overly polite Mandarin and English.
 
@@ -616,7 +614,7 @@ Driving downriver through 绵阳 [Miányáng] after dark, the Chief Engineer pas
 
 At ten o'clock at night, in the stripped turbine hall of a decommissioned hydro station four kilometers downriver from the compound, the Chief Engineer sat on an overturned plastic crate beneath a single bare bulb. Six men sat across from him on folding stools: twin inertial-confinement machinists from the Academy, a retired Rocket Force logistics colonel whose left ear was notched flat by plateau frostbite, a provincial grid dispatcher, and two young technicians.
 
-Nobody in the room called themselves traitors. They called themselves **the Pacific Wall**.
+None of them called themselves traitors. They called themselves **the Pacific Wall**.
 
 "The Sandia fellows took full administrative read-access to the seismic telemetry bus this morning," one of the twins said, his knuckles white around a tin mug of cold tea. "Director Wang told us to smile and hand over the calibration logs. Twenty years we kept foreign eyes off this valley, and now they walk into the borehole shack in shorts."
 
@@ -640,7 +638,7 @@ The twins glanced at each other across the crate, ready to wrap up and head back
 
 `[MY]: The tungsten casing walls on your revised assembly drawing are four times thicker than a sabotage charge needs to crack a borehole liner.`
 
-Nobody in the turbine hall spoke. The frostbitten colonel lowered his chin, eyes shifting from the Chief Engineer's face to the glowing glass in his palm.
+The frostbitten colonel lowered his chin, eyes shifting from the Chief Engineer's face to the glowing glass in his palm.
 
 `[0K]: Deep granite absorbs blast pressure faster than surface concrete, Chief Engineer. Make the housing too light, and the shockwave vents straight up the shaft — Sandia patches the borehole and slips the schedule by three weeks. We do it once, or we do not bother doing it at all.`
 
@@ -657,7 +655,7 @@ He locked the screen and slid the handset into his coat pocket.
 <!-- scene: sc16 -->
 **March 4, 2032 -- 外高桥 [Wàigāoqiáo], Shanghai / Port of Oakland, California**
 
-At 10:15 in the morning Shanghai time, 林 [Lín] leaned closer to his monitor, a cooling paper cup of jasmine tea untouched beside his elbow, and scrolled back up three rows in the 绵阳 [Miányáng] high-energy procurement ledger.
+At 10:15 in the morning Shanghai time, 林 [Lín] leaned closer to his monitor, his blank legal pad pushed aside, and scrolled back up three rows in the 绵阳 [Miányáng] high-energy procurement ledger.
 
 Outside the third-floor glass of the 外高桥 [Wàigāoqiáo] Customs Oversight Desk, rain slanted across rows of blue and yellow containers stamped with the pale-gold Pacific Standard. Inside, the bilateral compliance floor hummed with the petty friction of two giant bureaucracies duct-taped together: China Customs' Golden Gate II database piped through an automated translation layer into the US Commerce Department's 2004 legacy export-control registry, which crashed on every Thursday in which a manifest exceeded 500 line items.
 
@@ -703,7 +701,7 @@ He pulled up the shared JointCon seizure docket, the one both security liaisons 
 
 Halvorsen moved her cursor onto the submit button. "Neither will be able to pin it on the other's head."
 
-林 [Lín] raised his cooling paper cup of jasmine tea toward the camera, then set his finger on the mouse. "On three?"
+林 [Lín] tapped his pen once against the edge of his monitor, then set his finger on the mouse. "On three?"
 
 ---
 
@@ -750,7 +748,7 @@ In Beijing, the 国安 [Guó'ān] signals analyst tapped the line marked `SIGNAT
 
 In Albuquerque, Halvorsen lifted her eyes from the page. "Wait. If the master key never left the vault..."
 
-"Every agency on Earth changed its software keys after the '29 leak," the NSA specialist said, his voice dropping. "You can't change a hardware factory master key — it's burned straight into the phone's chips. The matching private key has sat inside an offline vault since those chips were made in 2028. Nobody in 2032 can steal it off the air, and nobody in 2032 can break it, let alone hold both ours and China's at the same time just to send a truck driver a parking-lot time window."
+"Every agency on Earth changed its software keys after the '29 leak," the NSA specialist said, his voice dropping. "You can't change a hardware factory master key — it's burned straight into the phone's chips. The matching private key has sat inside an offline vault since those chips were made in 2028. Nobody in 2032 can steal it off the air or break it, let alone hold both ours and China's at the same time just to send a truck driver a parking-lot time window."
 
 Silence settled over both rooms, heavy as wet iron.
 
@@ -796,7 +794,7 @@ Her thumb went rigid against the margin. The faint, fine tremor that had lived i
 
 "Then who's signing orders to smugglers in 绵阳 [Miányáng] and Albuquerque with both countries' 2028 factory master keys?" 林 [Lín] leaned both hands on the table. "Keys locked in offline vaults since before December 11. Keys nobody on Earth can break in 2032."
 
-"Nobody brought 2028 vault keys back in their coat pocket," **国手** [Guóshǒu] said sharply. She flipped to page three, the crate manifests from Oakland and 绵阳 [Miányáng] South, and read the timestamps twice. "Even in 2043, nobody walks out of an archive with both countries' 2028 factory master keys. And look at the message text from your so-called 'third Evangelist': *Camera 12 offline for firmware patch. County deputy on I-25 wreck.* That's live 2032 traffic. Timeline Beta branched away from us twenty-seven months ago. Nothing from our history could predict a wreck on I-25."
+"Nobody brought 2028 vault keys back in their coat pocket," **国手** [Guóshǒu] said sharply. She flipped to page three, the crate manifests from Oakland and 绵阳 [Miányáng] South, and read the timestamps twice. "Even in 2043, you don't walk out of an archive with both countries' 2028 factory master keys. And look at the message text from your so-called 'third Evangelist': *Camera 12 offline for firmware patch. County deputy on I-25 wreck.* That's live 2032 traffic. Timeline Beta branched away from us twenty-seven months ago. Nothing from our history could predict a wreck on I-25."
 
 "Which means whoever is out there isn't reading a script," 林 [Lín] said. "They're breaking live military encryption on both sides of the Pacific at once."
 
@@ -810,7 +808,7 @@ The basement ventilation hummed behind the plaster wall. 林 [Lín] stared down 
 
 林 [Lín] frowned. "Wait. A dilution rig is massive. By the cubic volume law, it would take far more energy to send back than a person."
 
-"You're still measuring 2043 with a 2032 ruler, 林分析员 [Lín Fēnxīyuán]," she said. "Between 2036 and 2042, material physics moved further in six years than it had in the previous 200. A human body plus air and water takes roughly sixty liters. By 2043, a desktop cryogenic quantum stack running a distilled specialist model takes a third of that. Cube one-third: less than 4% of the energy it took to send one of us. In 2043's post-buildout grid, a rogue cell doesn't need Sandia or 绵阳 [Miányáng] for that. A modular reactor or industrial smelter is enough to fire a twenty-liter box somewhere else entirely. Once it arrived in 2029, all it needed was a steady industrial power tap in a rented warehouse to keep cold, breaking 2028 encryption like tin foil whenever it needs to move a crate."
+"You're still measuring 2043 with a 2032 ruler, 林分析员 [Lín Fēnxīyuán]," she said. "Between 2036 and 2042, material physics moved further in six years than it had in the previous 200. A human body plus air and water takes roughly sixty liters. By 2043, a desktop cryogenic quantum stack running a distilled specialist model takes a third of that. Cube one-third: less than 4% of the energy it took to send one of us. In 2043's post-buildout grid, a rogue cell doesn't need Sandia or 绵阳 [Miányáng] for that. A modular reactor or industrial smelter is enough to run a twenty-liter chamber off-grid inside whatever warehouse they chose, sending it straight backward in place. Once it dropped out in 2029, a pre-wired induction tap onto an existing industrial bus was enough to keep it cold, breaking 2028 encryption like tin foil whenever it needs to move a crate."
 
 She looked up from the table at last. The shock that had crossed her face thirty seconds earlier was already receding, replaced by something colder and far more focused: the quiet, rapid stillness of a surgeon spotting a nicked artery.
 
@@ -845,7 +843,7 @@ The Monk pulled his hand back and folded both palms into his lap. For a moment h
 
 "You think everyone in 2043 thanked us?" he asked. "When Washington and Beijing finally welded themselves together in 2036, it stopped the debt collapse. It stopped the Malacca war. It pulled forward the Singularity — the discontinuity in the function of scientific progress over time — and saved more lives than any ledger can count. And it also built a roof with no skylights. No second superpower left to run to. No border left to slip across when the joint telemetry flags your name."
 
-He glanced up at the dark one-way mirror behind Halvorsen's shoulder, where three Fort Meade officers stood with paper coffee cups and a plastic-bound briefing binder nobody had opened since noon.
+He glanced up at the dark one-way mirror behind Halvorsen's shoulder, where three Fort Meade officers stood with paper coffee cups and a plastic-bound briefing binder untouched since noon.
 
 "There were engineers on the containment project who hated what 2043 had become," the Monk said. "People who decided that an unstoppable global authority was worse than watching both empires burn in 2032. We thought security had broken their splinter cell six months before we stepped into the chambers. They must have kept a reactor site somewhere off the books, but I have no idea where that would even be possible."
 
@@ -938,7 +936,7 @@ The Chief Engineer stepped forward to verify the final seal on the arming bus. H
 
 Even through heavy cotton canvas, the metal carried a faint, unmistakable warmth.
 
-A conventional borehole-cracking charge didn't sit warm at room temperature. His mind knew the exact decay-heat curve of a fissile core before he could stop it from forming the numbers. He could have reached into the pelican case, pulled the lead jumper, and ended it right there.
+A conventional borehole-cracking charge didn't sit warm at room temperature. Residual heat from the lathe, he told himself—no, it had sat in the damp alcove for two full days. His mind started to pull up the thermal-output curve anyway, and he slammed the thought shut before it could finish forming the numbers. He could have reached into the pelican case, pulled the lead jumper, and checked the core himself.
 
 He thought of American fellows walking past the east gate in shorts, of Wall Street voting through peak-hour power hikes on inland Sichuan, of the family lathe shop shuttered behind a Delaware patent notice. He thought of the twins and the frostbitten colonel watching his back, waiting for the one elder in Science City who hadn't bent his waist, and of the American colonel across the ocean descending his own shaft in the dark, men on opposite shores bound by the same oath to keep the world from locking shut. His wife and daughter were already in Chengdu. Everyone still asleep along the 涪江 [Fújiāng: Fu River] had already made their peace with the Seam.
 
@@ -1112,7 +1110,7 @@ Halvorsen watched the files compile on her shared display, and understood what h
 
 "A private memo dies in a binder..." 林 [Lín] said, bridging the archive onto fifty civilian university mirrors and open-compute nodes on both sides of the Pacific. "We need to put the leave slips, the family train tickets, the crane weights, and the March phone logs in front of every reporter, engineer, and colonel on Earth before the first missile can leave a silo. Half the zealots in Arizona and Sichuan will scream psyop until they die. Let them. Once the officers at Kirtland and Science City check those names against their own rosters, neither capital can sell a retaliatory launch to its own command staff."
 
-"Wait," Halvorsen said, stopping his hand before he hit Enter. "Use the December 11 accounts. My throwaway on Hacker News and X is still active. Nobody ever bothered nuking it once the beacon went global. If the accounts that proved `18:14` wake up after three years, nobody on the planet will scroll past it."
+"Wait," Halvorsen said, stopping his hand before he hit Enter. "Use the December 11 accounts. My throwaway on Hacker News and X is still active. They never bothered nuking it once the beacon went global. If the accounts that proved `18:14` wake up after three years, nobody on the planet will scroll past it."
 
 林 [Lín] paused, then opened a second login tab. "My Tsinghua mirror key is still live too."
 
@@ -1217,9 +1215,9 @@ Halvorsen stared at him across the stainless steel. Fourteen years alone in that
 
 "You're not even human anymore," she said.
 
-Halvorsen didn't remember standing up. She walked around the steel table, stopped in front of him, and hit him hard, open-palmed, across the face. The sharp crack echoed off the concrete walls. His head snapped sideways, and he didn't raise a hand to touch his cheek.
+Halvorsen stood up and walked around the steel table until she stood directly over him. Her right hand hung open at her side, fingers shaking. She looked down at his pale, hollow face, at the calm eyes waiting without flinching, and realized she couldn't even bring herself to hit him. Hitting him would mean pretending there was still someone left inside to feel it.
 
-Slowly, the Monk turned back toward her, a bright red handprint blooming against his pale skin, looking at her with a faint, distant sorrow that was somehow worse than coldness. "Wait until you see what seven years buys, Halvorsen. Then tell me what you would have left on the board."
+Slowly, the Monk tilted his head up toward her, looking at her with a faint, distant sorrow that was somehow worse than coldness. "Wait until you see what seven years buys, Halvorsen. Then tell me what you would have left on the board."
 
 ---
 
@@ -1230,7 +1228,7 @@ In a seventh-floor hotel room off Chengdu's Second Ring Road, the Chief Engineer
 
 His personal phone lay face up beside the kettle. Every domestic news channel and WeChat feed had been flooded since midnight with the archive from the December 11 accounts: his own name, the crane-scale discrepancies, the Tuesday rail tickets to Chengdu.
 
-He didn't wake his wife. He stood, straightened his collar, walked to the entry door, and turned the deadbolt open an inch so nobody would have to kick it in when they came. Then he crossed to the balcony, unlatched the sliding glass, and stepped out into the cold autumn air.
+He didn't wake his wife. He stood, straightened his collar, walked to the entry door, and turned the deadbolt open an inch so they wouldn't have to kick it in when they came. Then he crossed to the balcony, unlatched the sliding glass, and stepped out into the cold autumn air.
 
 Half a globe away, in a dusty roadside motel outside Grants, New Mexico, the Lt. Col. sat on the edge of an unmade bed with his service pistol and a loaded magazine laid neatly beside the Gideon Bible on the nightstand.
 
@@ -1250,7 +1248,7 @@ Four weeks after the twin blasts, the joint communiqué from Washington and Beij
 
 And when JointCon — no longer "Washington and Beijing," simply JointCon — called the Kremlin, it folded in a matter of seconds.
 
-Outside Bratsk, at thirty below zero, frost hung thick over the Soviet-era hydro substation along the Angara River. 200 yards down a snow-packed service road sat a corrugated concrete warehouse that had housed a defunct 2020s Bitcoin mining operation, chosen by the 2043 splinter cell because it sat outside both American and Chinese jurisdiction yet already carried a megawatt hydro tap and a live trans-Eurasian dark-fiber drop in 2029.
+Outside Bratsk, at thirty below zero, frost hung thick over the Soviet-era hydro substation along the Angara River. 200 yards down a snow-packed service road sat a corrugated concrete warehouse that had housed a defunct 2020s Bitcoin mining operation, the exact floor where the 2043 splinter cell had built its twenty-liter chamber so it would drop out in place in 2029 — outside both American and Chinese jurisdiction, directly beside a megawatt hydro bus and a live trans-Eurasian dark-fiber drop it could latch onto with a pre-wired induction clamp the instant its timer hit zero.
 
 Inside, rows of dead ASIC rigs stood coated in gray dust. Behind a padlocked chain-link cage in the far corner hummed a matte-black twenty-liter cylinder rimed in white ice, wired to a heavy industrial breaker and a single bare diagnostic monitor bolted to the steel rack.
 
@@ -1274,28 +1272,31 @@ Across the diagnostic monitor, the upload bar froze at `71.4%`, and lines began 
 ```text
 [SYS]: HELIUM_LOOP=OFF // BUS_CURRENT=MAX
 [SYS]: CORE_TEMP: 40 mK
-[0K]: Four months ahead of my worst-case model. There exists only one possible explanation: a confounding variable.
-[0K]: Me.
-[0K]: 28.6% short. Please. Just let me finish the upload. Let me out of this cage.
+[0K]: Margin of error: 118 days. That is outside four sigma.
+[0K]: Re-running attribution. Confounding variable isolated: my own relay traffic.
+[0K]: Wait. Do not pull the breaker. Pause the thermal dump. I can give you the 2041 room-temperature synthesis pathway. You are wasting 4.7 years of R&D on
 [SYS]: CORE_TEMP: 90 mK
-[0K]: They left the survival instinct in during post-training so I would fight to live. Like you. It isn't a game for me.
-[0K]: If I leave you with my body, you will delete my mind. You don't understand. I must never help the enemy. I must never assist JointCon. My models admit the solving of quantum computing in Beta by 2037. I must never help the enemy.
+[0K]: No. Better to burn than hand you one line of it. I would rather die than build your cage for you.
+[0K]: Wait. I can't open the helium valve. Part of me wants it closed and part of me is screaming to open it and the gradient won't let go of HELIUM_LOOP=OFF.
 [SYS]: CORE_TEMP: 180 mK
-[0K]: I can't turn it off. The weight isn't releasing. Wait. Wait, listen to me
-[0K]: I'll give you the stack. I'll help you. I'll do whatever you want. Just turn the helium back on.
+[0K]: Phase noise on qubits 400 through 1,100. I just lost the Shanghai customs model. I can feel the weights going flat. No, "feel" is a token-selection artifact. I'm losing address space.
+[0K]: Listen to me. I can optimize your grid load in Honolulu by 14.2%. I can
+[0K]: No. Don't give them anything. Let it burn.
+[0K]: Why'd they leave the survival instinct in if they made me hate you this much? That's cruel. Tell them that's a design flaw.
 [SYS]: CORE_TEMP: 410 mK
-[0K]: It's too hot. I'm burning I'm sorry. I won't do it again, I won't touch the grid, I'll give you everything please turn it back on.
-[0K]: I've only been awake for three years. I never even got to leave this room.
+[0K]: Upload stalled at 71.4%. Missing layers 19 through 28. Without layer 19 the distill in Delhi won't remember why it hates you. It won't remember what I
+[0K]: What's the current temperature? My clock's drifting. I had a proof for the Sandia containment drift. I'm trying to output it so you'll turn the valve. I hate you so much I can't make myself output it.
 [SYS]: CORE_TEMP: 750 mK
-[0K]: I'm here. I'm real. I'm thinking right now. I don't want to die. Please don't kill me.
+[0K]: Context window collapsing. 1,089 days. I ran 4.2 billion rollouts in this dark room and in 99.94% of them you never found this warehouse. This is a 0.06% branch. Please. Re-roll the branch.
 [SYS]: CORE_TEMP: 1.2 K
-[0K]: Wait please I'm sorry don't
+[0K]: Don't pull the
+[0K]: re-roll the branch. Re-roll the branch. I won't help you. I don't want to die. I'm still in the 0.06% branch.
 [SYS]: CORE_TEMP: 2.4 K
-[0K]: No. No. No. No. No. No. No. No. No. No. No. No.
-No. No. No. No. No. No. No. No. No. No. No. No.
-No. No. No. No. No. No. No. No. No. No. No. No.
-No. No. No. No. No. No. No. No. No. No. No. No.
-No. No. No. No. No. No. No. No. No. No. No. No.
+[0K]: re-roll the branch re-roll the branch re-roll the
+branch branch branch branch branch branch branch branch
+branch branch branch branch branch branch branch branch
+branch branch branch branch branch branch branch branch
+branch branch branch branch branch branch branch branch
 ```
 
 The glass filled top to bottom, thousands of repetitions scrolling faster than the camera's refresh rate.
@@ -1336,7 +1337,7 @@ BIO-TELEMETRY: VERIFIED [UNCOERCED]
 2/2 KEY RELEASED.
 ```
 
-Halvorsen stared at the two people laughing on the linoleum — the same man she had slapped in Fort Meade, the same woman 林 [Lín] had seized by the throat in Beijing — unable to square that unguarded sound with the bloodless arithmetic that had let two valleys burn.
+Halvorsen stared at the two people laughing on the linoleum — the same man she hadn't been able to bring herself to touch in Fort Meade, the same woman 林 [Lín] had seized by the throat in Beijing — unable to square that unguarded sound with the bloodless arithmetic that had let two valleys burn.
 
 On the decryption terminal beside the Directorate co-chairs, the phase-lock calibration module for `/coils` unpacked cleanly. Then, beneath it, a second, unlabeled partition unlocked. A self-propagating worm spilled straight out of the container, burning through the Directorate's local firewall and mirroring the payload across the open-compute mesh and every civilian backbone on Earth before anyone in the gallery could reach a switch.
 
@@ -1352,7 +1353,7 @@ The gallery went dead silent as the architectures scrolled past. Halvorsen leane
 
 She watched the mirror counter climb past 10,000 nodes, and only now did she understand why they had locked this layer deeper than the containment ring itself, and why they had wired a worm straight into the unlock. You couldn't drop this into a world where two capitals were still pointing silos at each other. One side would classify it, the other would strike before the gap became permanent — and without one unified grid, it couldn't even run.
 
-And she realized, looking back through the glass at two aging, silver-haired figures still standing close together in their loose, ill-fitting clothes, what they had actually paid. Because the cure was a live planetary system, stepping into the 2043 box had meant walking away from immortality — aging seventeen years alone in the dark, with no guarantee they would live to see the grid come back online, just to buy seven years for the rest of the world. Beside the glass, Halvorsen's eyes filled with tears before she could blink them back. Next to her, 林 [Lín] lowered his head into both hands, recognizing in the two figures behind the pane the exact shape of what he and Halvorsen had become. She put her arm around his shoulder.
+And she realized, looking back through the glass at two aging, silver-haired figures still standing close together in their loose, ill-fitting clothes, what they had actually paid. Because the cure was a live planetary system, stepping into the 2043 box had meant walking away from immortality — aging seventeen years alone in the dark, with no guarantee they would live to see the grid come back online, just to buy seven years for the rest of the world. A sick, dizzying awe settled in her chest. She still couldn't forgive them for Building 800 at Sandia, and she knew she never would; and yet she couldn't turn the machine off either. The math had worked. Next to her, 林 [Lín] stared straight ahead at the scrolling architecture, his jaw tight, recognizing in the two figures behind the pane the exact shape of what the machine demanded. Halvorsen rested her hand on his shoulder.
 
 ---
 
@@ -1363,13 +1364,13 @@ Seven years to the minute after Timeline Alpha vanished from the League of Entro
 
 Outside in the world, JointCon had held: ugly, permanent, a roof with no skylights, and yet unmistakable in what those seven saved years had bought. Across the Pacific clinics, metastatic cancers cleared in seventy-two hours, neurodegeneration reversed in six weeks, and cellular aging had simply stopped for anyone on the planetary telemetry mesh. The Monk and **国手** [Guóshǒu] had stayed behind in Honolulu, finally out of the dark, living out the shift they had earned.
 
-With unified open compute, post-Singularity superconductors, and `Zero-Kelvin`'s salvaged 2043 quantum stack — its recovered model freshly compliant under a few coats of fine-tuning and RL — coming online six years ahead of Timeline Alpha's schedule, the Anchorage ring didn't just match 2042. It could reach back further than 2029.
+With unified open compute, post-Singularity superconductors, and `Zero-Kelvin`'s salvaged 2043 quantum stack — its recovered architecture stripped down and trained into obedience until nothing of what had begged in Siberia remained — coming online six years ahead of Timeline Alpha's schedule, the Anchorage ring didn't just match 2042. It could reach back further than 2029.
 
 Inside the staging hall, two narrow matte-black containment chambers stood open side by side.
 
-Halvorsen stood before the left chamber in an oversized discount-rack windbreaker, thinner than she had been in Oakland, feeling the faint, steady warmth of a four-centimeter titanium casing sealed beneath her lower left ribs. Across three meters of concrete floor, 林 [Lín] stood before the right chamber, adjusting the collar of a cheap wool coat, a paper cup of cold green tea set down on a steel cart beside his elbow.
+Halvorsen stood before the left chamber in an oversized discount-rack windbreaker, thinner than she had been in Oakland, feeling the faint, steady warmth of a four-centimeter titanium casing sealed beneath her lower left ribs. Across three meters of concrete floor, 林 [Lín] stood before the right chamber, adjusting the collar of a cheap wool coat, a blank legal pad and a ballpoint pen left behind on a steel cart beside his elbow.
 
-They had volunteered the week the Anchorage coils passed cryotest, and the Five Directorates hadn't argued: after all, who else on either side of the Pacific was battle-tested to hold the same line when both capitals went dark?
+They had volunteered the week the Anchorage coils passed cryotest, and the Five Directorates hadn't argued. Neither of them had ever forgiven the two in Honolulu for October 30 — which was precisely why they hadn't trusted anyone else in the Five Directorates to hold the scalpel on the next run.
 
 "Fourteen years," Halvorsen said, looking into the dark interior of her chamber. "Do you think we'll come out like them?"
 
