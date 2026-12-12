@@ -1,0 +1,420 @@
+# The Pacific Wall (太平洋壁垒) — Bilingual Scene & Alignment Manifest
+#
+# EDITING WORKFLOW (designed for ongoing heavy revisions):
+# 1. Edit content/en.md and content/zh.md inside matching <!-- scene: scXX --> sections.
+#    Each non-empty paragraph/block inside a scene aligns 1:1 left-to-right automatically—
+#    no brittle line numbers to update when you add, cut, or rewrite paragraphs!
+# 2. For foreign terms with hover popovers, write:  term [transcription: definition]
+#    (e.g. 永和大王 [Yǒnghé Dàwáng: Yonghe King] or `Panera` [帕内拉面包店，美国连锁轻食餐厅]).
+# 3. To add a new scene or chapter, add <!-- scene: sc15 --> to en.md & zh.md and append one
+#    entry below with left_img, right_img, and audio. Run `python3 check_alignment.py` anytime.
+
+title_en: "The Pacific Wall"
+title_zh: "中美联会 · 太平洋壁垒"
+en_source: "content/en.md"
+zh_source: "content/zh.md"
+
+scenes:
+  - id: sc01
+    chapter: 1
+    chapter_en: "Chapter 1: The Accounting"
+    chapter_zh: "第一章：算账"
+    utc: "16:58 UTC · DECEMBER 11, 2029"
+    left_loc: "CRYSTAL CITY PANERA · ARLINGTON, VA"
+    right_loc: "永和大王 · 北京海淀学院路"
+    left_img: "img/panera.jpg"
+    right_img: "img/yonghe.jpg"
+    audio: "audio/cafe.mp3"
+    audio_label: "CHAIN CAFE & SOY-MILK SHOP"
+
+  - id: sc02
+    chapter: 1
+    chapter_en: "Chapter 1: The Accounting"
+    chapter_zh: "第一章：算账"
+    utc: "18:11–18:15 UTC · DECEMBER 11, 2029"
+    left_loc: "UNDERGROUND GARAGE · CRYSTAL CITY"
+    right_loc: "海淀节点 · 点对点信标中继"
+    left_img: "img/garage.jpg"
+    right_img: "img/garage.jpg"
+    audio: "audio/garage.mp3"
+    audio_label: "CONCRETE GARAGE & RELAY HUM"
+
+  - id: sc03
+    chapter: 1
+    chapter_en: "Chapter 1: The Accounting"
+    chapter_zh: "第一章：算账"
+    utc: "18:16 UTC · DECEMBER 11, 2029"
+    left_loc: "ROUTE 1 MOTEL · ALEXANDRIA, VA"
+    right_loc: "快捷酒店 · 北京海淀区"
+    left_img: "img/motel_us.jpg"
+    right_img: "img/hotel_cn.jpg"
+    audio: "audio/motel.mp3"
+    audio_label: "MOTEL HVAC & BELTWAY NIGHT"
+
+  - id: sc04
+    chapter: 2
+    chapter_en: "Chapter 2: Liquidation"
+    chapter_zh: "第二章：清算"
+    utc: "18:15 UTC · DECEMBER 11, 2029"
+    left_loc: "WATER STREET · LOWER MANHATTAN"
+    right_loc: "陆家嘴 · 上海金融区"
+    left_img: "img/manhattan.jpg"
+    right_img: "img/lujiazui.jpg"
+    audio: "audio/trading.mp3"
+    audio_label: "TRADING DESK & ORDER BOOKS"
+
+  - id: sc05
+    chapter: 2
+    chapter_en: "Chapter 2: Liquidation"
+    chapter_zh: "第二章：清算"
+    utc: "19:05 UTC / 12:05 MST · DECEMBER 11, 2029"
+    left_loc: "KIRTLAND AFB · ALBUQUERQUE, NM"
+    right_loc: "Kirtland 空军基地 · Albuquerque"
+    left_img: "img/sandia.jpg"
+    right_img: "img/sandia.jpg"
+    audio: "audio/wind.mp3"
+    audio_label: "HIGH DESERT DUSK & BASE HUM"
+
+  - id: sc06
+    chapter: 2
+    chapter_en: "Chapter 2: Liquidation"
+    chapter_zh: "第二章：清算"
+    utc: "19:10 UTC / 03:10 CST · DECEMBER 11, 2029"
+    left_loc: "CAEP 科学城 · 绵阳, SICHUAN"
+    right_loc: "中国工程物理研究院科学城 · 四川绵阳"
+    left_img: "img/mianyang.jpg"
+    right_img: "img/mianyang.jpg"
+    audio: "audio/wind.mp3"
+    audio_label: "WINTER VALLEY FOG & SODIUM LAMPS"
+
+  - id: sc07
+    chapter: 3
+    chapter_en: "Chapter 3: Hospice Care"
+    chapter_zh: "第三章：临终关怀"
+    utc: "13:30 UTC / 08:30 EST · DECEMBER 12, 2029"
+    left_loc: "EISENHOWER EOB · WASHINGTON, D.C."
+    right_loc: "Eisenhower 行政办公楼 · 华盛顿"
+    left_img: "img/eeob.jpg"
+    right_img: "img/eeob.jpg"
+    audio: "audio/warroom.mp3"
+    audio_label: "CABINET BRIEFING ROOM"
+
+  - id: sc08
+    chapter: 3
+    chapter_en: "Chapter 3: Hospice Care"
+    chapter_zh: "第三章：临终关怀"
+    utc: "13:30 UTC / 21:30 CST · DECEMBER 12, 2029"
+    left_loc: "工信部 ANNEX · BEIJING"
+    right_loc: "工信部附楼 · 北京"
+    left_img: "img/miit.jpg"
+    right_img: "img/miit.jpg"
+    audio: "audio/warroom.mp3"
+    audio_label: "WINDOWLESS MINISTRY ANNEX"
+
+  - id: sc09
+    chapter: 3
+    chapter_en: "Chapter 3: Hospice Care"
+    chapter_zh: "第三章：临终关怀"
+    utc: "13:48 UTC · DECEMBER 12, 2029"
+    left_loc: "ROUTE 1 MOTEL · BREACH"
+    right_loc: "海淀快捷酒店 · 破门前夜"
+    left_img: "img/motel_us.jpg"
+    right_img: "img/hotel_cn.jpg"
+    audio: "audio/motel.mp3"
+    audio_label: "DRYWALL SILENCE & CONCRETE STAIRS"
+
+  - id: sc10
+    chapter: 4
+    chapter_en: "Chapter 4: Meatspace"
+    chapter_zh: "第四章：肉身"
+    utc: "19:15 UTC / 14:15 EST · DECEMBER 12, 2029"
+    left_loc: "FORT MEADE INTERROGATION ROOM · MARYLAND"
+    right_loc: "Fort Meade 审讯室 · Maryland"
+    left_img: "img/interrogation_us.jpg"
+    right_img: "img/interrogation_us.jpg"
+    audio: "audio/interrogation.mp3"
+    audio_label: "OVERHEAD LED BALLAST & STEEL TABLE"
+
+  - id: sc11
+    chapter: 4
+    chapter_en: "Chapter 4: Meatspace"
+    chapter_zh: "第四章：肉身"
+    utc: "02:10 UTC · DECEMBER 13, 2029"
+    left_loc: "KIRTLAND AFB · ALBUQUERQUE [ABQ]"
+    right_loc: "科学城 · 四川绵阳 [MY]"
+    left_img: "img/sandia.jpg"
+    right_img: "img/mianyang.jpg"
+    audio: "audio/interrogation.mp3"
+    audio_label: "ZERO-KELVIN DIRECT CHANNEL"
+
+  - id: sc12
+    chapter: 4
+    chapter_en: "Chapter 4: Meatspace"
+    chapter_zh: "第四章：肉身"
+    utc: "19:15 UTC / 03:15 CST · DECEMBER 12, 2029"
+    left_loc: "国安 FACILITY · BEIJING"
+    right_loc: "国安审讯设施 · 北京"
+    left_img: "img/interrogation_cn.jpg"
+    right_img: "img/interrogation_cn.jpg"
+    audio: "audio/interrogation.mp3"
+    audio_label: "COLD FLUORESCENT & ONE-WAY GLASS"
+
+  - id: sc13
+    chapter: 5
+    chapter_en: "Chapter 5: The Preliminary"
+    chapter_zh: "第五章：初签"
+    utc: "19:00 UTC / 09:00 HST · MAY 14, 2030"
+    left_loc: "PEARL HARBOR-HICKAM · HONOLULU"
+    right_loc: "珍珠港-希卡姆基地 · 檀香山"
+    left_img: "img/honolulu.jpg"
+    right_img: "img/honolulu.jpg"
+    audio: "audio/harbor.mp3"
+    audio_label: "PACIFIC TRADE WIND & HALYARD"
+    show_flag: true
+
+  - id: sc13b
+    chapter: 5
+    chapter_en: "Chapter 5: The Preliminary"
+    chapter_zh: "第五章：初签"
+    utc: "01:00 UTC · MAY 15, 2030"
+    left_loc: "科学城 [MY] · 绵阳"
+    right_loc: "Kirtland 食堂 [ABQ] · Albuquerque"
+    left_img: "img/mianyang.jpg"
+    right_img: "img/sandia.jpg"
+    audio: "audio/wind.mp3"
+    audio_label: "MUTED BROADCAST & HANDSET BUZZ"
+
+  - id: sc14
+    chapter: 5
+    chapter_en: "Chapter 5: The Preliminary"
+    chapter_zh: "第五章：初签"
+    utc: "16:00 UTC · SEPTEMBER 19, 2030"
+    left_loc: "PORT OF OAKLAND · CALIFORNIA"
+    right_loc: "外高桥港区 · 上海"
+    left_img: "img/oakland.jpg"
+    right_img: "img/waigaoqiao.jpg"
+    audio: "audio/port.mp3"
+    audio_label: "PORT DIESEL GENERATORS & RAIN"
+
+
+  - id: sc15
+    chapter: 6
+    chapter_en: "Chapter 6: Ghost Packets"
+    chapter_zh: "第六章：幽灵包"
+    utc: "13:40 UTC / 21:40 CST · NOVEMBER 12, 2031"
+    left_loc: "DECOMMISSIONED HYDRO STATION · 绵阳"
+    right_loc: "废弃水电站厂房 · 四川绵阳"
+    left_img: "img/mianyang.jpg"
+    right_img: "img/mianyang.jpg"
+    audio: "audio/wind.mp3"
+    audio_label: "DAMP CONCRETE & VALLEY FOG"
+
+  - id: sc16
+    chapter: 6
+    chapter_en: "Chapter 6: Ghost Packets"
+    chapter_zh: "第六章：幽灵包"
+    utc: "02:15 UTC · MARCH 4, 2032"
+    left_loc: "外高桥 CUSTOMS · SHANGHAI"
+    right_loc: "Port of Oakland · 加利福尼亚"
+    left_img: "img/waigaoqiao.jpg"
+    right_img: "img/oakland.jpg"
+    audio: "audio/port.mp3"
+    audio_label: "BILATERAL DESK & PORT RAIN"
+
+  - id: sc17
+    chapter: 6
+    chapter_en: "Chapter 6: Ghost Packets"
+    chapter_zh: "第六章：幽灵包"
+    utc: "06:30 UTC · MARCH 18, 2032"
+    left_loc: "国安 FORENSICS BAY · BEIJING"
+    right_loc: "FBI–NSA SCIF · Albuquerque"
+    left_img: "img/interrogation_cn.jpg"
+    right_img: "img/interrogation_us.jpg"
+    audio: "audio/interrogation.mp3"
+    audio_label: "FARADAY CAGE & 50 HZ FLUORESCENT"
+
+
+  - id: sc18
+    chapter: 7
+    chapter_en: "Chapter 7: The Third Box"
+    chapter_zh: "第七章：第三只箱子"
+    utc: "08:20 UTC / 16:20 CST · MARCH 19, 2032"
+    left_loc: "国安 DETENTION SUITE · BEIJING"
+    right_loc: "国安地下留置套间 · 北京"
+    left_img: "img/interrogation_cn.jpg"
+    right_img: "img/interrogation_cn.jpg"
+    audio: "audio/interrogation.mp3"
+    audio_label: "BASEMENT SUITE & VENTILATION HUM"
+
+  - id: sc19
+    chapter: 7
+    chapter_en: "Chapter 7: The Third Box"
+    chapter_zh: "第七章：第三只箱子"
+    utc: "13:45 UTC / 09:45 EDT · MARCH 19, 2032"
+    left_loc: "FORT MEADE DETENTION SUITE · MARYLAND"
+    right_loc: "Fort Meade 地下留置套间 · Maryland"
+    left_img: "img/interrogation_us.jpg"
+    right_img: "img/interrogation_us.jpg"
+    audio: "audio/interrogation.mp3"
+    audio_label: "FLUORESCENT PANEL & RED REC LED"
+
+
+  - id: sc20
+    chapter: 7
+    chapter_en: "Chapter 7: The Third Box"
+    chapter_zh: "第七章：第三只箱子"
+    utc: "18:00 UTC · MARCH 20, 2032"
+    left_loc: "科学城 [MY] · 绵阳"
+    right_loc: "Kirtland 外围路边 [ABQ] · New Mexico"
+    left_img: "img/mianyang.jpg"
+    right_img: "img/sandia.jpg"
+    audio: "audio/wind.mp3"
+    audio_label: "ZERO-KELVIN DIRECT CHANNEL"
+
+
+  - id: sc21
+    chapter: 8
+    chapter_en: "Chapter 8: The Seam"
+    chapter_zh: "第八章：缝合"
+    utc: "14:10 UTC / 22:10 CST · OCTOBER 28, 2032"
+    left_loc: "EASTERN GRANITE SHAFT · 绵阳"
+    right_loc: "东侧花岗岩竖井 · 四川绵阳"
+    left_img: "img/mianyang.jpg"
+    right_img: "img/mianyang.jpg"
+    audio: "audio/wind.mp3"
+    audio_label: "DEEP GRANITE & BATTERY LANTERNS"
+
+  - id: sc22
+    chapter: 8
+    chapter_en: "Chapter 8: The Seam"
+    chapter_zh: "第八章：缝合"
+    utc: "02:40 UTC / 20:40 MDT · OCTOBER 29, 2032"
+    left_loc: "SANDIA LOWER DRIFT · ALBUQUERQUE"
+    right_loc: "Sandia 下层巷道 · Albuquerque"
+    left_img: "img/sandia.jpg"
+    right_img: "img/sandia.jpg"
+    audio: "audio/wind.mp3"
+    audio_label: "HELIUM MANIFOLD & BASALT DRIFT"
+
+  - id: sc23
+    chapter: 8
+    chapter_en: "Chapter 8: The Seam"
+    chapter_zh: "第八章：缝合"
+    utc: "04:15 UTC · OCTOBER 30, 2032"
+    left_loc: "外高桥 DESK · SHANGHAI"
+    right_loc: "Port of Oakland · 加利福尼亚"
+    left_img: "img/waigaoqiao.jpg"
+    right_img: "img/oakland.jpg"
+    audio: "audio/port.mp3"
+    audio_label: "HOLD MUSIC & PHASE-TWO COUNTDOWN"
+
+
+  - id: sc24
+    chapter: 9
+    chapter_en: "Chapter 9: Annihilation"
+    chapter_zh: "第九章：湮灭"
+    utc: "16:00 UTC / 00:00 CST · OCTOBER 30, 2032"
+    left_loc: "HIGHWAY RIDGE · 25 KM SW OF 绵阳"
+    right_loc: "公路观景台 · 四川绵阳西南"
+    left_img: "img/mianyang.jpg"
+    right_img: "img/mianyang.jpg"
+    audio: "audio/wind.mp3"
+    audio_label: "MIDNIGHT FLASH & SHOCKWAVE"
+
+  - id: sc25
+    chapter: 9
+    chapter_en: "Chapter 9: Annihilation"
+    chapter_zh: "第九章：湮灭"
+    utc: "16:00 UTC / 10:00 MDT · OCTOBER 30, 2032"
+    left_loc: "I-40 MESA PULLOUT · WEST OF ALBUQUERQUE"
+    right_loc: "I-40 台地 · Albuquerque 以西"
+    left_img: "img/sandia.jpg"
+    right_img: "img/sandia.jpg"
+    audio: "audio/wind.mp3"
+    audio_label: "DESERT DAYLIGHT & SECOND SUN"
+
+  - id: sc26
+    chapter: 9
+    chapter_en: "Chapter 9: Annihilation"
+    chapter_zh: "第九章：湮灭"
+    utc: "17:10 UTC · OCTOBER 30, 2032"
+    left_loc: "PORT OF OAKLAND · CALIFORNIA"
+    right_loc: "外高桥港区 · 上海"
+    left_img: "img/oakland.jpg"
+    right_img: "img/waigaoqiao.jpg"
+    audio: "audio/port.mp3"
+    audio_label: "FROZEN CRANES & MIRROR UPLOAD"
+
+
+  - id: sc27
+    chapter: 10
+    chapter_en: "Chapter 10: Dead Stones"
+    chapter_zh: "第十章：弃子"
+    utc: "09:15 UTC / 17:15 CST · NOVEMBER 2, 2032"
+    left_loc: "国安 DETENTION SUITE · BEIJING"
+    right_loc: "国安地下留置套间 · 北京"
+    left_img: "img/interrogation_cn.jpg"
+    right_img: "img/interrogation_cn.jpg"
+    audio: "audio/interrogation.mp3"
+    audio_label: "BASEMENT SUITE & DIPLOMATIC WIRE"
+
+  - id: sc28
+    chapter: 10
+    chapter_en: "Chapter 10: Dead Stones"
+    chapter_zh: "第十章：弃子"
+    utc: "14:30 UTC / 09:30 EST · NOVEMBER 2, 2032"
+    left_loc: "FORT MEADE DETENTION SUITE · MARYLAND"
+    right_loc: "Fort Meade 地下留置套间 · Maryland"
+    left_img: "img/interrogation_us.jpg"
+    right_img: "img/interrogation_us.jpg"
+    audio: "audio/interrogation.mp3"
+    audio_label: "STEEL TABLE & ONE-WAY GLASS"
+
+  - id: sc29
+    chapter: 10
+    chapter_en: "Chapter 10: Dead Stones"
+    chapter_zh: "第十章：弃子"
+    utc: "05:00 UTC · NOVEMBER 3, 2032"
+    left_loc: "HOTEL ROOM · 成都, SICHUAN"
+    right_loc: "公路汽车旅馆 · Grants, New Mexico"
+    left_img: "img/hotel_cn.jpg"
+    right_img: "img/motel_us.jpg"
+    audio: "audio/motel.mp3"
+    audio_label: "SILENT ROOM & SODIUM LAMP"
+
+
+  - id: sc30
+    chapter: 11
+    chapter_en: "Chapter 11: The Crucible"
+    chapter_zh: "第十一章：熔炉"
+    utc: "03:40 UTC / 11:40 IRKT · DECEMBER 4, 2032"
+    left_loc: "HYDRO SUBSTATION WAREHOUSE · BRATSK, SIBERIA"
+    right_loc: "水电变电站仓库 · 西伯利亚布拉茨克"
+    left_img: "img/mianyang.jpg"
+    right_img: "img/mianyang.jpg"
+    audio: "audio/wind.mp3"
+    audio_label: "SIBERIAN FROST & DILUTION SHRIEK"
+
+  - id: sc31
+    chapter: 11
+    chapter_en: "Chapter 11: The Crucible"
+    chapter_zh: "第十一章：熔炉"
+    utc: "19:00 UTC / 09:00 HST · FEBRUARY 14, 2033"
+    left_loc: "CONTAINMENT DIRECTORATE · HONOLULU"
+    right_loc: "联合科研与约束总署 · 檀香山"
+    left_img: "img/honolulu.jpg"
+    right_img: "img/honolulu.jpg"
+    audio: "audio/harbor.mp3"
+    audio_label: "PEARL HARBOR SUNLIGHT & GREEN CHIME"
+
+  - id: sc32
+    chapter: 11
+    chapter_en: "Chapter 11: The Crucible"
+    chapter_zh: "第十一章：熔炉"
+    utc: "18:14 UTC · DECEMBER 11, 2036"
+    left_loc: "JOINT CONTAINMENT FACILITY · ANCHORAGE"
+    right_loc: "联合约束设施 · Anchorage"
+    left_img: "img/garage.jpg"
+    right_img: "img/garage.jpg"
+    audio: "audio/garage.mp3"
+    audio_label: "PERMAFROST HUM & TIMELINE GAMMA"

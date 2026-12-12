@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local dev scripts & design docs
+dev_server.py
+DESIGN_SYSTEM.md
+pacific-wall/build_gloss_audio.py
+pacific-wall/check_alignment.py
+
+# Drafts, prototypes & reference media
+inspiration/
+avatars/
+prototypes/
+igor-blue/
+b0.html
+b2.html
+b3.html
+b4.html
+merge-a.html
+merge-c.html

@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IGOR BLACK</title>
+  <meta name="description" content="IGOR BLACK — Works, objects, sound, and notes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cut: 52vh;
+      --paper: #efece6;
+      --obsidian: #0a0b0d;
+      --ink: #111110;
+      --sat-mode: 0.72;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'IBM Plex Mono', monospace;
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+    }
+
+    .stage {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* ============================================================
+       UNDER-WORLD: Pure Bone Paper + Pure SVG 1800s Paris Engraving
+       + Subtle Satellite Terrain Echo + Rock-Steady Semantic Neural-Synth Graph
+       ============================================================ */
+    .under-world {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(170deg, #f4f1eb 0%, #eae6dd 60%, #e1ddd3 100%);
+      contain: layout style paint;
+    }
+
+    canvas#satUnder {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.14;
+      mix-blend-mode: multiply;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .under-engraving {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 54%;
+      opacity: 0.84;
+      pointer-events: none;
+      z-index: 4;
+      transform: translateZ(0);
+    }
+
+    /* Rock-steady monochrome semantic neural-synth graph (zero wibble!) */
+    svg#neuralNet {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 6;
+    }
+    svg#neuralNet .nn-tag-txt {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.06em;
+    }
+    svg#neuralNet .nn-sq { stroke-width: 1.35; }
+
+    /* ============================================================
+       OVER-WORLD: 100% REAL Silver-Gelatin ESA Copernicus Sentinel-2 Photography
+       + Pure SVG Brutalist Monolith Vectors + Still Pale Silver Eclipse Core
+       ZERO AI RENDERS. ZERO ORANGE. ZERO MOUSE-WIBBLING LIGHTS.
+       ============================================================ */
+    .over-world {
+      position: absolute;
+      inset: 0;
+      z-index: 8;
+      clip-path: inset(0 0 calc(100vh - var(--cut)) 0);
+      pointer-events: none;
+      background: #0a0b0d;
+      contain: layout style paint;
+    }
+
+    canvas#satOver {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: var(--sat-mode);
+      transition: opacity 420ms ease;
+      z-index: 1;
+    }
+
+    /* Architecturally FIXED pale silver eclipse core behind monolith cleft (zero wibble!) */
+    .silver-core {
+      position: absolute;
+      left: 50%;
+      top: 52%;
+      width: 440px;
+      height: 440px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: radial-gradient(circle,
+        rgba(248, 247, 242, 0.90) 0%,
+        rgba(220, 222, 226, 0.38) 18%,
+        rgba(170, 174, 180, 0.10) 44%,
+        transparent 70%
+      );
+      z-index: 2;
+    }
+
+    .monolith-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.88;
+      transition: opacity 420ms ease;
+      z-index: 3;
+      transform: translateZ(0);
+    }
+
+    .orbital-reticle {
+      position: absolute;
+      left: 50%;
+      top: 32%;
+      width: 140px;
+      height: 140px;
+      transform: translate(-50%, -50%);
+      z-index: 4;
+      opacity: 0.28;
+    }
+
+    .top-hatch {
+      position: absolute;
+      top: 22px;
+      left: 34px;
+      right: 34px;
+      height: 9px;
+      opacity: 0.65;
+      z-index: 6;
+      background: repeating-linear-gradient(
+        -58deg,
+        #efece6 0px,
+        #efece6 3px,
+        transparent 3px,
+        transparent 11px
+      );
+    }
+
+    /* ============================================================
+       STARK MONOCHROME HORIZON SHUTTER RAIL (ZERO ORANGE!)
+       ============================================================ */
+    .shutter-rail {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: var(--cut);
+      height: 1.5px;
+      background: #111110;
+      z-index: 18;
+      cursor: ns-resize;
+      touch-action: none;
+    }
+    .shutter-rail::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: -18px;
+      bottom: -18px;
+    }
+    .rail-vernier {
+      position: absolute;
+      top: 1.5px;
+      left: 0;
+      right: 0;
+      height: 9px;
+      opacity: 0.36;
+      pointer-events: none;
+      background:
+        repeating-linear-gradient(90deg, #111110 0 1px, transparent 1px 12px) 0 0 / 100% 5px no-repeat,
+        repeating-linear-gradient(90deg, #111110 0 1.5px, transparent 1.5px 60px) 0 0 / 100% 9px no-repeat;
+    }
+
+    /* Minimal Obsidian & Bone Caliper Handle pinned cleanly on the RIGHT */
+    .caliper-handle {
+      position: absolute;
+      right: 34px;
+      top: 50%;
+      transform: translateY(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #0a0b0d;
+      color: #efece6;
+      border: 1px solid rgba(239, 236, 230, 0.38);
+      padding: 5px 12px 5px 8px;
+      font-size: 10px;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      font-variant-numeric: tabular-nums;
+      cursor: ns-resize;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    #depthReadout {
+      display: inline-block;
+      min-width: 13ch;
+      white-space: nowrap;
+    }
+
+    .audio-btn {
+      font-family: inherit;
+      font-size: 9.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      background: transparent;
+      color: rgba(239, 236, 230, 0.76);
+      border: 1px solid rgba(239, 236, 230, 0.28);
+      padding: 3px 7px;
+      min-width: 8.5ch;
+      text-align: center;
+      cursor: pointer;
+      transition: all 140ms ease;
+    }
+    .audio-btn:hover { color: #ffffff; border-color: #efece6; }
+    .audio-btn.on {
+      background: #efece6;
+      color: #0a0b0d;
+      border-color: #efece6;
+    }
+
+    .grip-bars { display: inline-flex; flex-direction: column; gap: 2px; opacity: 0.6; margin-left: 2px; }
+    .grip-bars span { width: 10px; height: 1px; background: #efece6; display: block; }
+
+    /* ============================================================
+       STARK SPLIT-HORIZON TYPOGRAPHY PINNED LEFT (SQUARE-RATIO COMPOSITION AT ALL SIZES)
+       ============================================================ */
+    .split-top {
+      position: absolute;
+      left: 34px;
+      bottom: calc(100vh - var(--cut) + 7px);
+      z-index: 16;
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(3.2rem, 7.6vw, 7.4rem);
+      font-weight: 800;
+      line-height: 0.82;
+      letter-spacing: -0.055em;
+      color: #f4f2ec;
+      transform: scaleX(1.18);
+      transform-origin: left bottom;
+      pointer-events: none;
+      text-shadow: 0 6px 26px rgba(0, 0, 0, 0.55);
+    }
+
+    .split-bottom {
+      position: absolute;
+      left: 34px;
+      top: calc(var(--cut) + 8px);
+      z-index: 16;
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(3.2rem, 7.6vw, 7.4rem);
+      font-weight: 800;
+      line-height: 0.82;
+      letter-spacing: -0.055em;
+      color: #0e0e0d;
+      transform: scaleX(1.18);
+      transform-origin: left top;
+      pointer-events: none;
+    }
+
+    /* Bottom archival navigation */
+    .bottom-nav {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 28px 34px 18px;
+      background: linear-gradient(180deg, rgba(239, 236, 230, 0) 0%, rgba(239, 236, 230, 0.9) 62%, rgba(239, 236, 230, 0.98) 100%);
+      z-index: 22;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #111110;
+      font-variant-numeric: tabular-nums;
+    }
+    .bottom-nav nav { display: flex; gap: 26px; }
+    .bottom-nav button,
+    .bottom-nav a {
+      font-family: inherit;
+      font-size: inherit;
+      letter-spacing: inherit;
+      text-transform: inherit;
+      background: none;
+      border: 0;
+      border-bottom: 1px solid transparent;
+      padding: 0 0 2px;
+      color: #111110;
+      text-decoration: none;
+      cursor: pointer;
+      transition: border-color 140ms ease;
+    }
+    .bottom-nav button:hover,
+    .bottom-nav a:hover { border-bottom-color: #111110; }
+
+    .sat-badge {
+      color: #5b5953;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      cursor: pointer;
+    }
+    .sat-badge:hover { color: #111110; }
+
+    /* Archival Ledger Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 40;
+      background: rgba(10, 11, 13, 0.66);
+      backdrop-filter: blur(6px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 220ms ease;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+    .ledger {
+      width: min(820px, 94vw);
+      background: #efece6;
+      color: #111110;
+      border: 1px solid #111110;
+      padding: 28px 32px;
+      font-variant-numeric: tabular-nums;
+    }
+    .ledger-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #111110;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .ledger-close {
+      font-family: inherit;
+      font-size: 10.5px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background: #111110;
+      color: #efece6;
+      border: 0;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+    .ledger-row {
+      display: grid;
+      grid-template-columns: 48px 1.6fr 1fr 70px;
+      align-items: baseline;
+      padding: 12px 4px;
+      border-bottom: 1px dashed rgba(17, 17, 16, 0.25);
+      font-size: 12px;
+      gap: 12px;
+    }
+    .ledger-row.head {
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      color: #66635c;
+      border-bottom: 1px solid #111110;
+    }
+    .ledger-title { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 14px; }
+    .ledger-title a { color: #111110; text-decoration: none; border-bottom: 1px solid #111110; padding-bottom: 1px; }
+    .ledger-title a:hover { background: #111110; color: #efece6; }
+
+    .grain {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 30;
+      opacity: 0.045;
+      background-image: url('assets/grain.png');
+      background-repeat: repeat;
+    }
+
+    @media (max-width: 900px) {
+      .split-top, .split-bottom { left: 22px; font-size: clamp(2.6rem, 11vw, 4.6rem); }
+      .caliper-handle { right: 20px; }
+      .top-hatch { left: 22px; right: 22px; }
+      .sat-badge { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="stage" id="stage">
+    <!-- UNDER-WORLD: Pure Bone Paper + Pure SVG 1800s Paris Engraving + Rock-Steady Semantic Neural-Synth Graph -->
+    <div class="under-world">
+      <canvas id="satUnder" width="768" height="512"></canvas>
+      <img class="under-engraving" src="svg/cities-ink.svg" alt="Pure vector ink engraving of 1800s Parisian iron viaducts and glass domes" />
+      <svg id="neuralNet" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice"></svg>
+    </div>
+
+    <!-- OVER-WORLD: Real Silver-Gelatin ESA Copernicus Sentinel-2 Photography + Pure SVG Brutalist Monolith -->
+    <div class="over-world" id="overWorld">
+      <canvas id="satOver" width="768" height="512"></canvas>
+      <div class="silver-core"></div>
+      <img class="monolith-svg" src="svg/monolith-vector.svg" alt="Pure vector brutalist steel monolith" />
+      <svg class="orbital-reticle" viewBox="0 0 140 140" fill="none">
+        <circle cx="70" cy="70" r="54" stroke="#efece6" stroke-width="0.8" stroke-dasharray="3 5"/>
+        <line x1="70" y1="6" x2="70" y2="30" stroke="#efece6" stroke-width="0.8"/>
+        <line x1="70" y1="110" x2="70" y2="134" stroke="#efece6" stroke-width="0.8"/>
+        <line x1="6" y1="70" x2="30" y2="70" stroke="#efece6" stroke-width="0.8"/>
+        <line x1="110" y1="70" x2="134" y2="70" stroke="#efece6" stroke-width="0.8"/>
+      </svg>
+      <div class="top-hatch"></div>
+    </div>
+
+    <!-- Split horizon typography riding the physical shutter (left-aligned) -->
+    <div class="split-top">IGOR</div>
+    <div class="split-bottom">BLACK</div>
+
+    <!-- Stark Monochrome Caliper Shutter Rail: Audio Toggle + Fixed-Width Depth & Chord -->
+    <div class="shutter-rail" id="shutterRail" title="Drag up or down to slide the horizon">
+      <div class="rail-vernier"></div>
+      <div class="caliper-handle" id="caliperHandle">
+        <button class="audio-btn" id="audioBtn" title="Toggle neural-coordinated ambient synth">SOUND</button>
+        <span id="depthReadout">48% · Dm9</span>
+        <span class="grip-bars"><span></span><span></span></span>
+      </div>
+    </div>
+
+    <footer class="bottom-nav">
+      <span id="locLabel" class="sat-badge" title="Click to toggle satellite prominence">S2 · LOCATING…</span>
+      <nav>
+        <button data-drawer="works">Works</button>
+        <button data-drawer="objects">Objects</button>
+        <button data-drawer="sound">Sound</button>
+        <button data-drawer="notes">Notes</button>
+        <a href="mailto:igor@igor.black">Mail</a>
+      </nav>
+      <span>IGOR.BLACK · 2026</span>
+    </footer>
+
+    <div class="drawer-backdrop" id="drawerBackdrop">
+      <div class="ledger" role="dialog" aria-modal="true">
+        <div class="ledger-top">
+          <span id="ledgerHeading">IGOR BLACK</span>
+          <button class="ledger-close" id="ledgerClose">ESC / CLOSE</button>
+        </div>
+        <div id="ledgerBody"></div>
+      </div>
+    </div>
+
+    <div class="grain"></div>
+  </div>
+
+  <script src="js/neural-synth.js"></script>
+  <script src="js/neural-net.js"></script>
+  <script>
+    /* ============================================================
+       1. EAR-VERIFIED WARM AMBIENT SYNTH COORDINATED 1:1 TO NEURAL NODES
+          Each node is BOTH a real browser/device/satellite signal AND an instrument!
+       ============================================================ */
+    const synth = createIgorSynth();
+    const audioBtn = document.getElementById('audioBtn');
+    const depthReadout = document.getElementById('depthReadout');
+    const cores = navigator.hardwareConcurrency || 8;
+    const dpr = (window.devicePixelRatio || 1).toFixed(1);
+
+    function syncAudioUi() {
+      const on = synth.isEnabled();
+      audioBtn.classList.toggle('on', on);
+      audioBtn.textContent = on ? 'SOUND ON' : 'SOUND';
+    }
+
+    audioBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      synth.toggle();
+      syncAudioUi();
+    });
+
+    function triggerInstrument(node, payload) {
+      switch (node.role) {
+        case 'pulse':
+          synth.playPulse(payload === 'BEAT' ? 1.0 : 0.55);
+          return payload === 'BEAT' ? 'CLK' : '';
+        case 'harmony': {
+          const ch = synth.advanceChord();
+          net.setNodeLabel(2, `HARM · ${ch}`, 108);
+          updateDepthReadout();
+          return ch;
+        }
+        case 'sub':
+          synth.playSub(0.85);
+          return 'SUB';
+        case 'pad':
+          synth.playPad(0.8);
+          return synth.currentChord();
+        case 'felt':
+          return synth.playFelt(0.62) || 'FELT';
+        case 'pluck':
+          return synth.playPluck(0.55) || 'PLK';
+        case 'shimmer':
+          return synth.playShimmer(0.45) || 'SHM';
+        case 'space':
+          return 'HALL';
+        default:
+          return '';
+      }
+    }
+
+    let lastDragAudition = 0;
+
+    const net = createDynamicNeuralNet(document.getElementById('neuralNet'), {
+      width: 1280,
+      height: 720,
+      maxDist: 315,
+      onNodeClick: (node) => {
+        // Clicking any instrument node starts audio if off and plays that exact voice immediately!
+        if (!synth.isEnabled()) {
+          synth.start();
+          syncAudioUi();
+        }
+        return triggerInstrument(node, 'BEAT');
+      },
+      onNodeMove: (node, metrics, dragged) => {
+        const res = synth.updateNodeSpatial(node.role, { ...metrics, dragged });
+        if (!dragged) return;
+
+        // Live musical feedback as you sculpt the network
+        if (node.role === 'harmony' && res && res.changed) {
+          net.setNodeLabel(2, `HARM · ${res.name}`, 108);
+          updateDepthReadout();
+          return;
+        }
+        if (node.role === 'space' && res && typeof res.spacePct === 'number') {
+          net.setNodeLabel(7, `SPACE · HALL ${String(res.spacePct).padStart(2, '0')}%`, 128);
+          return;
+        }
+        if (node.role === 'pulse') {
+          const bpm = Math.round(44 + (1 - metrics.yNorm) * 62);
+          net.setNodeLabel(0, `PULSE · ${bpm} BPM`, 122);
+        }
+        // Softly audition melodic/harmonic voices while dragging so you hear pitch, pan & filter change live
+        const now = performance.now();
+        if (synth.isEnabled() && now - lastDragAudition > 290 && node.role !== 'harmony' && node.role !== 'space') {
+          lastDragAudition = now;
+          triggerInstrument(node, 'BEAT');
+        }
+      },
+      onMessageArrive: (from, to, payload) => {
+        return triggerInstrument(to, payload);
+      },
+      nodes: [
+        // Lower section — rock-steady drafted positions, clear of BLACK at default 52vh cut!
+        // Each node pairs an INSTRUMENT voice with a REAL browser/device/satellite signal:
+        { role: 'pulse',   x: 145, y: 525, fixedLabel: 'PULSE · SOL +14°', kind: 'hollow', w: 122, layer: 0 },
+        { role: 'sub',     x: 275, y: 622, fixedLabel: 'SUB · CUT 48%',    kind: 'hollow', w: 108, layer: 1 },
+        { role: 'harmony', x: 468, y: 552, fixedLabel: `HARM · ${synth.currentChord()}`, kind: 'solid', w: 108, layer: 1 }, // Anchored on lone Parisian silhouette!
+        { role: 'felt',    x: 655, y: 540, fixedLabel: `FELT · CPU ${cores}T`, kind: 'hollow', w: 112, layer: 2 },
+        { role: 'pad',     x: 785, y: 625, fixedLabel: 'PAD · ALB 0.31',   kind: 'solid',  w: 112, layer: 2 },
+        { role: 'pluck',   x: 965, y: 530, fixedLabel: `PLUCK · ${window.innerWidth}×${window.innerHeight}`, kind: 'hollow', w: 132, layer: 3 },
+        { role: 'shimmer', x: 1015,y: 622, fixedLabel: `SHIM · DPR ${dpr}X`, kind: 'hollow', w: 116, layer: 3 },
+        // Upper section (revealed when dragging the horizon shutter up!)
+        { role: 'space',   x: 560, y: 248, fixedLabel: 'SPACE · S2 786KM', kind: 'solid',  w: 124, layer: 2 },
+      ]
+    });
+
+    window.addEventListener('resize', () => {
+      net.setNodeLabel(5, `PLUCK · ${window.innerWidth}×${window.innerHeight}`, 136);
+    });
+
+    /* ============================================================
+       2. LIVE IP GEOLOCATION -> WEBGL MORPHING BLOB SHADER COALESCING INTO SENTINEL-2
+       ============================================================ */
+    const satOver = document.getElementById('satOver');
+    const satUnder = document.getElementById('satUnder');
+    const satUnderCtx = satUnder.getContext('2d');
+    const locLabel = document.getElementById('locLabel');
+    const monolithEl = document.querySelector('.monolith-svg');
+
+    // Offscreen 2D canvas collects the 6 Sentinel-2 tiles cleanly for both WebGL texture upload & albedo sampling
+    const satBuf = document.createElement('canvas');
+    satBuf.width = 768;
+    satBuf.height = 512;
+    const satBufCtx = satBuf.getContext('2d', { willReadFrequently: true });
+
+    let userCity = 'PARIS', userLat = 48.8566, userLon = 2.3522, satBoost = false;
+
+    // WebGL domain-warped liquid-blob shader that physically morphs & condenses into the real satellite terrain!
+    const satShader = (() => {
+      const gl = satOver.getContext('webgl', { alpha: false, antialias: false, preserveDrawingBuffer: true });
+      if (!gl) return null;
+
+      const vsSrc = `
+        attribute vec2 aPos;
+        varying vec2 vUv;
+        void main() {
+          vUv = vec2(aPos.x * 0.5 + 0.5, 0.5 - aPos.y * 0.5);
+          gl_Position = vec4(aPos, 0.0, 1.0);
+        }
+      `;
+      const fsSrc = `
+        precision mediump float;
+        varying vec2 vUv;
+        uniform float uTime;
+        uniform float uMorph;
+        uniform sampler2D uTex;
+
+        float hash(vec2 p) {
+          return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);
+        }
+        float noise(vec2 p) {
+          vec2 i = floor(p);
+          vec2 f = fract(p);
+          vec2 u = f * f * (3.0 - 2.0 * f);
+          return mix(
+            mix(hash(i + vec2(0.0, 0.0)), hash(i + vec2(1.0, 0.0)), u.x),
+            mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), u.x),
+            u.y
+          );
+        }
+        float fbm(vec2 p) {
+          float v = 0.0;
+          float a = 0.5;
+          mat2 rot = mat2(0.80, -0.60, 0.60, 0.80);
+          for (int i = 0; i < 4; i++) {
+            v += a * noise(p);
+            p = rot * p * 2.04 + vec2(1.7, 9.2);
+            a *= 0.5;
+          }
+          return v;
+        }
+
+        void main() {
+          float t = uTime * 0.24;
+          vec2 p = vUv * vec2(3.4, 2.3);
+
+          // Two-pass domain-warped organic morphing blob field
+          vec2 q = vec2(
+            fbm(p + vec2(t * 0.55, -t * 0.35)),
+            fbm(p + vec2(5.2 - t * 0.42, 1.3 + t * 0.48))
+          );
+          vec2 r = vec2(
+            fbm(p + 2.6 * q + vec2(1.7, 9.2) + t * 0.32),
+            fbm(p + 2.6 * q + vec2(8.3, 2.8) - t * 0.28)
+          );
+          float blob = fbm(p + 2.4 * r);
+
+          // Sculpt soft liquid-silver blob contours on obsidian ground
+          float ridge = smoothstep(0.24, 0.78, blob);
+          float iso = smoothstep(0.46, 0.52, blob) - smoothstep(0.52, 0.58, blob);
+          float blobLum = mix(0.05, 0.76, ridge * ridge) + iso * 0.14;
+
+          // Smooth morph curve: as uMorph 0 -> 1, the blob's own warp field pulls & condenses into the real satellite image!
+          float m = smoothstep(0.0, 1.0, uMorph);
+          float inv = 1.0 - m;
+          vec2 warp = (r - 0.5) * 0.22 * inv * inv;
+          vec2 satUv = clamp(vUv + warp, 0.002, 0.998);
+          vec3 satRgb = texture2D(uTex, satUv).rgb;
+          float satLum = dot(satRgb, vec3(0.299, 0.587, 0.114));
+
+          // Organic darkroom emulsion reveal driven by the blob field itself
+          float reveal = smoothstep(blob * 0.55 - 0.15, blob * 0.55 + 0.35, m * 1.38 - 0.12);
+          float lum = mix(blobLum, satLum, reveal);
+
+          // Subtle organic coalesce sheen at the moving boundary + baked contrast(1.42) brightness(0.54)
+          float edgeGlow = reveal * (1.0 - reveal) * 0.28 * sin(m * 3.14159);
+          float graded = clamp(((lum + edgeGlow - 0.5) * 1.42 + 0.5) * 0.54, 0.0, 1.0);
+          gl_FragColor = vec4(vec3(graded), 1.0);
+        }
+      `;
+
+      function compile(type, src) {
+        const s = gl.createShader(type);
+        gl.shaderSource(s, src);
+        gl.compileShader(s);
+        return gl.getShaderParameter(s, gl.COMPILE_STATUS) ? s : null;
+      }
+      const vs = compile(gl.VERTEX_SHADER, vsSrc);
+      const fs = compile(gl.FRAGMENT_SHADER, fsSrc);
+      if (!vs || !fs) return null;
+
+      const prog = gl.createProgram();
+      gl.attachShader(prog, vs);
+      gl.attachShader(prog, fs);
+      gl.linkProgram(prog);
+      if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return null;
+      gl.useProgram(prog);
+
+      const buf = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+      const aPos = gl.getAttribLocation(prog, 'aPos');
+      gl.enableVertexAttribArray(aPos);
+      gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
+
+      const tex = gl.createTexture();
+      gl.bindTexture(gl.TEXTURE_2D, tex);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([14, 15, 18, 255]));
+
+      const uTime = gl.getUniformLocation(prog, 'uTime');
+      const uMorph = gl.getUniformLocation(prog, 'uMorph');
+      const uTex = gl.getUniformLocation(prog, 'uTex');
+      gl.uniform1i(uTex, 0);
+
+      let startMs = performance.now();
+      let morphStartMs = null;
+      let morphVal = 0;
+      let running = true;
+
+      function frame(now) {
+        if (!running) return;
+        const elapsed = (now - startMs) * 0.001;
+        if (morphStartMs !== null) {
+          morphVal = Math.min(1, (now - morphStartMs) / 1950);
+        }
+        gl.viewport(0, 0, satOver.width, satOver.height);
+        gl.uniform1f(uTime, elapsed);
+        gl.uniform1f(uMorph, morphVal);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+
+        // Once fully coalesced into the live satellite frame, freeze cleanly at zero GPU cost
+        if (morphVal >= 1) {
+          running = false;
+          return;
+        }
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+
+      return {
+        morphToCanvas(canvasEl) {
+          gl.bindTexture(gl.TEXTURE_2D, tex);
+          gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, canvasEl);
+          morphStartMs = performance.now();
+          if (!running) {
+            running = true;
+            requestAnimationFrame(frame);
+          }
+        }
+      };
+    })();
+
+    function computeSolarElevation(lat, lon) {
+      const now = new Date();
+      const start = new Date(Date.UTC(now.getUTCFullYear(), 0, 0));
+      const doy = Math.floor((now - start) / 86400000);
+      const decl = 23.44 * Math.sin((2 * Math.PI / 365) * (doy - 81)) * Math.PI / 180;
+      const utcH = now.getUTCHours() + now.getUTCMinutes() / 60;
+      const ha = ((utcH + lon / 15 - 12) * 15) * Math.PI / 180;
+      const phi = lat * Math.PI / 180;
+      const sinEl = Math.sin(phi) * Math.sin(decl) + Math.cos(phi) * Math.cos(decl) * Math.cos(ha);
+      return Math.round(Math.asin(Math.max(-1, Math.min(1, sinEl))) * 180 / Math.PI);
+    }
+
+    function latLonToTile(lat, lon, z) {
+      const x = Math.floor(((lon + 180) / 360) * Math.pow(2, z));
+      const rad = (lat * Math.PI) / 180;
+      const y = Math.floor(((1 - Math.log(Math.tan(rad) + 1 / Math.cos(rad)) / Math.PI) / 2) * Math.pow(2, z));
+      return { x, y };
+    }
+
+    function loadTile(url) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        img.crossOrigin = 'anonymous';
+        img.onload = () => resolve(img);
+        img.onerror = reject;
+        img.src = url;
+      });
+    }
+
+    async function loadCopernicusImagery(lat, lon, city) {
+      const z = 12;
+      const center = latLonToTile(lat, lon, z);
+      const tiles = [];
+      for (let dy = -1; dy <= 0; dy++) {
+        for (let dx = -1; dx <= 1; dx++) {
+          const tx = center.x + dx, ty = center.y + dy;
+          const eoxUrl = `https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2021_3857/default/g/${z}/${ty}/${tx}.jpg`;
+          const esriUrl = `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${ty}/${tx}`;
+          tiles.push(
+            loadTile(eoxUrl)
+              .catch(() => loadTile(esriUrl))
+              .then((img) => ({ img, gx: dx + 1, gy: dy + 1 }))
+              .catch(() => null)
+          );
+        }
+      }
+
+      const loaded = (await Promise.all(tiles)).filter(Boolean);
+      const latStr = `${Math.abs(lat).toFixed(2)}° ${lat >= 0 ? 'N' : 'S'}`;
+      const lonStr = `${Math.abs(lon).toFixed(2)}° ${lon >= 0 ? 'E' : 'W'}`;
+      const fullLocText = `S2 · ${city.toUpperCase()} · ${latStr} ${lonStr}`;
+
+      if (loaded.length > 0) {
+        satBufCtx.clearRect(0, 0, 768, 512);
+        satUnderCtx.clearRect(0, 0, 768, 512);
+        satUnderCtx.save();
+        satUnderCtx.filter = 'grayscale(1) contrast(1.25)';
+        loaded.forEach(({ img, gx, gy }) => {
+          satBufCtx.drawImage(img, gx * 256, gy * 256, 256, 256);
+          satUnderCtx.drawImage(img, gx * 256, gy * 256, 256, 256);
+        });
+        satUnderCtx.restore();
+
+        if (satShader) {
+          satShader.morphToCanvas(satBuf);
+        } else {
+          const fallbackCtx = satOver.getContext('2d');
+          if (fallbackCtx) fallbackCtx.drawImage(satBuf, 0, 0);
+        }
+
+        try {
+          const sample = satBufCtx.getImageData(320, 220, 128, 128).data;
+          let sum = 0;
+          for (let i = 0; i < sample.length; i += 16) {
+            sum += (0.299 * sample[i] + 0.587 * sample[i + 1] + 0.114 * sample[i + 2]) / 255;
+          }
+          const avgAlbedo = +(sum / (sample.length / 16)).toFixed(2);
+          net.setNodeLabel(4, `PAD · ALB ${avgAlbedo.toFixed(2)}`, 114);
+          synth.setSpace(avgAlbedo);
+        } catch (_) {}
+      }
+
+      const solar = computeSolarElevation(lat, lon);
+      net.setNodeLabel(0, `PULSE · SOL ${solar >= 0 ? '+' : ''}${solar}°`, 124);
+      net.setNodeLabel(7, `SPACE · ${city.toUpperCase().slice(0, 10)}`, 126);
+      locLabel.textContent = fullLocText;
+    }
+
+    async function initLocationAndSatellite() {
+      try {
+        const res = await fetch('https://get.geojs.io/v1/ip/geo.json');
+        if (!res.ok) throw new Error('geojs failed');
+        const g = await res.json();
+        userLat = parseFloat(g.latitude) || 48.8566;
+        userLon = parseFloat(g.longitude) || 2.3522;
+        userCity = g.city || g.region || 'EARTH';
+      } catch (_) {
+        try {
+          const res2 = await fetch('https://ipwho.is/');
+          const g2 = await res2.json();
+          if (g2.success) { userLat = g2.latitude; userLon = g2.longitude; userCity = g2.city || 'EARTH'; }
+        } catch (__) {}
+      }
+      loadCopernicusImagery(userLat, userLon, userCity);
+    }
+    initLocationAndSatellite();
+
+    function toggleSatView(e) {
+      if (e) e.stopPropagation();
+      satBoost = !satBoost;
+      document.documentElement.style.setProperty('--sat-mode', satBoost ? '1' : '0.72');
+      monolithEl.style.opacity = satBoost ? '0.26' : '0.88';
+    }
+    locLabel.addEventListener('click', toggleSatView);
+
+    /* ============================================================
+       3. PHYSICAL HORIZON SHUTTER RAIL (ON-DEMAND rAF — ZERO IDLE CPU!)
+       ============================================================ */
+    const root = document.documentElement;
+    const rail = document.getElementById('shutterRail');
+    let cutVh = 52, targetCutVh = 52, draggingRail = false, lastDetent = 26;
+    let animRunning = false;
+    let lastExposed = -1;
+    let lastReadout = '';
+
+    function updateDepthReadout() {
+      const exposed = Math.round(100 - cutVh);
+      const txt = `${String(exposed).padStart(2, '0')}% · ${synth.currentChord()}`;
+      if (txt !== lastReadout) {
+        lastReadout = txt;
+        depthReadout.textContent = txt;
+      }
+      if (exposed !== lastExposed) {
+        lastExposed = exposed;
+        net.setNodeLabel(1, `SUB · CUT ${String(exposed).padStart(2, '0')}%`, 112);
+        net.setEnergy(0.75 + (exposed / 100) * 0.65);
+        synth.setSpace(exposed / 100);
+      }
+    }
+
+    function animate() {
+      const prevCut = cutVh;
+      const diff = targetCutVh - cutVh;
+      if (!draggingRail && Math.abs(diff) < 0.015) {
+        cutVh = targetCutVh;
+        root.style.setProperty('--cut', `${cutVh.toFixed(2)}vh`);
+        updateDepthReadout();
+        animRunning = false;
+        return;
+      }
+      cutVh += diff * 0.16;
+      const vel = Math.abs(cutVh - prevCut);
+      root.style.setProperty('--cut', `${cutVh.toFixed(2)}vh`);
+      updateDepthReadout();
+      const detent = Math.round(cutVh / 2.6);
+      if (detent !== lastDetent) {
+        lastDetent = detent;
+        synth.playShutterClick(Math.min(1.15, 0.62 + vel * 0.28));
+      }
+      requestAnimationFrame(animate);
+    }
+
+    function wakeAnimate() {
+      if (!animRunning) {
+        animRunning = true;
+        requestAnimationFrame(animate);
+      }
+    }
+    root.style.setProperty('--cut', `${cutVh.toFixed(2)}vh`);
+    updateDepthReadout();
+
+    rail.addEventListener('pointerdown', (e) => {
+      if (e.target.closest('#audioBtn')) return;
+      draggingRail = true;
+      rail.setPointerCapture(e.pointerId);
+      wakeAnimate();
+    });
+    rail.addEventListener('pointermove', (e) => {
+      if (!draggingRail) return;
+      targetCutVh = Math.max(16, Math.min(82, (e.clientY / window.innerHeight) * 100));
+      wakeAnimate();
+    });
+    const endRail = () => { draggingRail = false; };
+    rail.addEventListener('pointerup', endRail);
+    rail.addEventListener('pointercancel', endRail);
+
+    window.addEventListener('wheel', (e) => {
+      if (drawerBackdrop.classList.contains('open')) return;
+      targetCutVh = Math.max(16, Math.min(82, targetCutVh - e.deltaY * 0.045));
+      wakeAnimate();
+    }, { passive: true });
+
+    /* ============================================================
+       4. ARCHIVAL LEDGER DRAWER
+       ============================================================ */
+    const drawerData = {
+      works: ['IGOR BLACK — SELECTED WORKS', [
+        ['01', '<a href="pacific-wall/">The Pacific Wall (中美联会) ↗</a>', 'Bilingual Parallel Fiction · Sound & Plates', '2026'],
+        ['02', 'Cité des Ponts / Sentinel-2', 'Vector Ink & Orbital Telemetry', '2026'],
+        ['03', 'Monolith Study IV', 'Brutalist Vector & Eclipse Light', '2026'],
+        ['04', 'Open Hand (36.6 °C)', 'Cyanotype & Neural Field', '2025'],
+      ]],
+      objects: ['IGOR BLACK — OBJECTS & INSTRUMENTS', [
+        ['01', 'IB-01 Field Instrument', 'Bead-Blasted Aluminum', '2026'],
+        ['02', 'After-Hours Deck', 'Milled Steel / Weathered Oak', '2025'],
+      ]],
+      sound: ['IGOR BLACK — SOUND & GENERATIVE ARCHIVE', [
+        ['01', 'Eight-Node Composition (Live)', 'Generative Modal Voices · Hall Reverb', '2026'],
+        ['02', 'Gare du Nord at 04:00', 'Field Recording · 18:12', '2025'],
+      ]],
+      notes: ['IGOR BLACK — NOTEBOOK FRAGMENTS', [
+        ['01', 'Watched From 786 Kilometers Up', 'Notebook · 05 pp', '2026'],
+        ['02', 'Holding Cold Metal Until It Warms', 'Notebook · 06 pp', '2025'],
+      ]]
+    };
+    const drawerBackdrop = document.getElementById('drawerBackdrop');
+    document.querySelectorAll('[data-drawer]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const [title, rows] = drawerData[b.dataset.drawer];
+        document.getElementById('ledgerHeading').textContent = title;
+        document.getElementById('ledgerBody').innerHTML =
+          '<div class="ledger-row head"><span>NO.</span><span>TITLE</span><span>MEDIUM</span><span style="text-align:right">YEAR</span></div>' +
+          rows.map(([n, t, m, y]) => `<div class="ledger-row"><span>${n}</span><span class="ledger-title">${t}</span><span>${m}</span><span style="text-align:right">${y}</span></div>`).join('');
+        drawerBackdrop.classList.add('open');
+      });
+    });
+    const closeDrawer = () => drawerBackdrop.classList.remove('open');
+    document.getElementById('ledgerClose').addEventListener('click', closeDrawer);
+    drawerBackdrop.addEventListener('click', (e) => { if (e.target === drawerBackdrop) closeDrawer(); });
+    window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDrawer(); });
+  </script>
+</body>
+</html>

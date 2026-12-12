@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Disclosure · 创作说明 — The Pacific Wall · 太平洋壁垒</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@300;400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/pacific-wall/css/pacific-base.css" />
+<style>
+  :root {
+    --obsidian: #0b0c0e;
+    --bone: #efece6;
+    --ink: #111110;
+    --hair-light: rgba(239, 236, 230, 0.14);
+    --hair-strong: rgba(239, 236, 230, 0.34);
+    --display: 'Cormorant Garamond', Georgia, serif;
+    --serif-en: 'Newsreader', Georgia, serif;
+    --serif-zh: 'Noto Serif SC', 'Songti SC', serif;
+    --sans-zh: 'Noto Sans SC', sans-serif;
+    --mono: 'IBM Plex Mono', monospace;
+  }
+  body {
+    min-height: 100vh;
+    background: var(--obsidian);
+    color: var(--bone);
+    display: flex;
+    flex-direction: column;
+  }
+  body.mode-light {
+    background: #f6f4ef;
+    color: var(--ink);
+  }
+  .disc-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background: url('/pacific-wall/img/circus.jpg') center center / cover no-repeat;
+    filter: brightness(0.68) contrast(1.06);
+    pointer-events: none;
+  }
+  body.mode-light .disc-bg {
+    filter: brightness(1.08) saturate(0.55) opacity(0.22);
+  }
+  .disc-scrim {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background:
+      linear-gradient(90deg,
+        rgba(8, 9, 11, 0.56) 0%,
+        rgba(8, 9, 11, 0.80) 18%,
+        rgba(8, 9, 11, 0.82) 50%,
+        rgba(8, 9, 11, 0.80) 82%,
+        rgba(8, 9, 11, 0.56) 100%),
+      linear-gradient(180deg, rgba(8, 9, 11, 0.72) 0%, rgba(8, 9, 11, 0.34) 45%, rgba(8, 9, 11, 0.78) 100%);
+  }
+  body.mode-light .disc-scrim {
+    background: rgba(246, 244, 239, 0.78);
+  }
+
+  .top-bar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 45;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 11px 22px;
+    background: rgba(9, 10, 12, 0.93);
+    border-bottom: 1px solid var(--hair-light);
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    transition: background 280ms ease, color 280ms ease, border-color 280ms ease;
+  }
+  body.mode-light .top-bar {
+    background: rgba(239, 236, 230, 0.96);
+    color: var(--ink);
+    border-bottom-color: rgba(17, 17, 16, 0.22);
+  }
+  .top-left { display: flex; align-items: center; gap: 14px; }
+  .top-right { display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
+  .home-link {
+    color: var(--bone);
+    text-decoration: none;
+    border-bottom: 1px solid var(--hair-strong);
+    padding-bottom: 1px;
+  }
+  body.mode-light .home-link {
+    color: var(--ink);
+    border-bottom-color: var(--ink);
+  }
+  .top-center {
+    padding: 3px 12px;
+    border: 1px solid var(--hair-strong);
+    background: rgba(8, 9, 11, 0.9);
+    color: var(--bone);
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    white-space: nowrap;
+  }
+  body.mode-light .top-center {
+    color: var(--ink);
+    border-color: var(--ink);
+    background: var(--bone);
+  }
+
+  .mode-symbol-btn {
+    display: inline-grid;
+    place-items: center;
+    width: 28px;
+    height: 26px;
+    padding: 0;
+    background: transparent;
+    color: var(--bone);
+    border: 1px solid var(--hair-strong);
+    cursor: pointer;
+    transition: background 160ms ease, color 160ms ease, border-color 160ms ease;
+  }
+  .mode-symbol-btn svg { width: 15px; height: 15px; display: block; overflow: visible; }
+  .mode-symbol-btn .sun-core { transform-origin: 12px 12px; transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1); transform: scale(1); }
+  .mode-symbol-btn .moon-cut { transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1); transform: translate(0, 0); }
+  .mode-symbol-btn .sun-rays { transform-origin: 12px 12px; opacity: 0; transform: scale(0.35) rotate(-45deg); transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1), opacity 260ms ease; }
+  .mode-symbol-btn:hover { background: var(--bone); color: var(--obsidian); }
+  body.mode-light .mode-symbol-btn { color: var(--ink); border-color: rgba(17, 17, 16, 0.45); }
+  body.mode-light .mode-symbol-btn .sun-core { transform: scale(0.62); }
+  body.mode-light .mode-symbol-btn .moon-cut { transform: translate(11px, -11px); }
+  body.mode-light .mode-symbol-btn .sun-rays { opacity: 1; transform: scale(1) rotate(0deg); }
+  body.mode-light .mode-symbol-btn:hover { background: var(--ink); color: var(--bone); border-color: var(--ink); }
+
+  .lang-swap-btn {
+    display: none;
+    align-items: center;
+    gap: 5px;
+    background: transparent;
+    color: var(--bone);
+    border: 1px solid var(--hair-strong);
+    padding: 4px 9px;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+  }
+  .lang-swap-btn .ls-sep { opacity: 0.45; }
+  .lang-swap-btn .ls-en, .lang-swap-btn .ls-zh { opacity: 0.48; }
+  .lang-swap-btn .ls-zh { font-family: var(--sans-zh); }
+  body:not(.mob-zh) .lang-swap-btn .ls-en { opacity: 1; font-weight: 500; }
+  body.mob-zh .lang-swap-btn .ls-zh { opacity: 1; font-weight: 500; }
+  body.mode-light .lang-swap-btn { color: var(--ink); border-color: rgba(17, 17, 16, 0.45); }
+
+  .disc-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(96px, 14vh, 148px) 0 clamp(64px, 10vh, 110px);
+    position: relative;
+    z-index: 10;
+  }
+  .disc-header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    max-width: min(980px, 68vw);
+    width: 100%;
+    margin: 0 auto clamp(38px, 6vh, 62px);
+  }
+  .disc-h-en {
+    text-align: right;
+    padding: 0 clamp(20px, 3vw, 42px) 0 16px;
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(24px, 2.8vw, 38px);
+    letter-spacing: 0.04em;
+    color: #ffffff;
+  }
+  .disc-h-zh {
+    text-align: left;
+    padding: 0 16px 0 clamp(20px, 3vw, 42px);
+    font-family: var(--serif-zh);
+    font-weight: 400;
+    font-size: clamp(22px, 2.4vw, 34px);
+    letter-spacing: 0.12em;
+    color: #ffffff;
+  }
+  .disc-h-core {
+    display: grid;
+    place-items: center;
+    min-width: 44px;
+    height: 44px;
+    padding: 0 8px;
+    border: 1px solid rgba(239, 236, 230, 0.45);
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: rgba(239, 236, 230, 0.72);
+  }
+  body.mode-light .disc-h-en,
+  body.mode-light .disc-h-zh { color: var(--ink); }
+  body.mode-light .disc-h-core {
+    border-color: rgba(17, 17, 16, 0.38);
+    color: rgba(17, 17, 16, 0.7);
+  }
+
+  .disc-grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: min(980px, 68vw);
+    width: 100%;
+    margin: 0 auto;
+    align-items: stretch;
+  }
+  .disc-grid::after {
+    content: '';
+    position: absolute;
+    top: 0; bottom: 0; left: 50%;
+    width: 1px;
+    background: rgba(239, 236, 230, 0.16);
+    pointer-events: none;
+  }
+  body.mode-light .disc-grid::after {
+    background: rgba(17, 17, 16, 0.16);
+  }
+  .disc-col {
+    padding: 8px clamp(24px, 3.6vw, 52px);
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .disc-en {
+    font-family: var(--serif-en);
+    font-size: clamp(16px, 1.24vw, 18.5px);
+    line-height: 1.84;
+    color: rgba(239, 236, 230, 0.92);
+  }
+  .disc-zh {
+    font-family: var(--serif-zh);
+    font-size: clamp(15px, 1.18vw, 17.5px);
+    line-height: 1.98;
+    letter-spacing: 0.025em;
+    color: rgba(239, 236, 230, 0.9);
+  }
+  body.mode-light .disc-en { color: rgba(17, 17, 16, 0.92); }
+  body.mode-light .disc-zh { color: rgba(17, 17, 16, 0.9); }
+
+  .disc-sig-cell {
+    justify-content: flex-start;
+  }
+  .disc-sig {
+    margin-top: 1.4em;
+    padding-top: 1.1em;
+    border-top: 1px solid rgba(239, 236, 230, 0.14);
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: rgba(239, 236, 230, 0.68);
+  }
+  .disc-zh .disc-sig {
+    font-family: var(--sans-zh);
+    font-size: 12.5px;
+    letter-spacing: 0.06em;
+  }
+  body.mode-light .disc-sig {
+    border-top-color: rgba(17, 17, 16, 0.16);
+    color: rgba(17, 17, 16, 0.68);
+  }
+
+  .disc-back {
+    margin-top: clamp(44px, 7vh, 72px);
+    display: flex;
+    justify-content: center;
+  }
+  .disc-back a {
+    display: inline-block;
+    padding: 7px 16px;
+    border: 1px solid rgba(239, 236, 230, 0.28);
+    color: rgba(239, 236, 230, 0.72);
+    text-decoration: none;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
+  }
+  .disc-back a:hover {
+    background: var(--bone);
+    color: var(--obsidian);
+    border-color: var(--bone);
+  }
+  body.mode-light .disc-back a {
+    border-color: rgba(17, 17, 16, 0.34);
+    color: rgba(17, 17, 16, 0.76);
+  }
+  body.mode-light .disc-back a:hover {
+    background: var(--ink);
+    color: var(--bone);
+    border-color: var(--ink);
+  }
+
+  @media (max-width: 680px) {
+    .top-bar { padding: 9px 12px; }
+    .top-center { display: none; }
+    .lang-swap-btn { display: inline-flex; justify-self: center; }
+    .disc-header { max-width: 100%; }
+    .disc-h-en { font-size: 22px; padding-right: 12px; }
+    .disc-h-zh { font-size: 20px; padding-left: 12px; }
+    .disc-grid { grid-template-columns: 1fr; max-width: 100%; }
+    .disc-grid::after { display: none; }
+    .disc-col { padding: 8px 22px; }
+    body:not(.mob-zh) .disc-zh { display: none; }
+    body.mob-zh .disc-en { display: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="disc-bg" aria-hidden="true"></div>
+  <div class="disc-scrim" aria-hidden="true"></div>
+  <header class="top-bar">
+    <div class="top-left">
+      <a class="home-link" href="/pacific-wall/">← THE PACIFIC WALL</a>
+    </div>
+    <div class="top-center">DISCLOSURE · 创作说明</div>
+    <button type="button" id="langToggleBtn" class="lang-swap-btn" aria-label="Swap between English and Chinese">
+      <span class="ls-en">EN</span><span class="ls-sep">⇄</span><span class="ls-zh">中文</span>
+    </button>
+    <div class="top-right">
+      <button type="button" id="modeToggleBtn" class="mode-symbol-btn" aria-label="Toggle dark and light mode" title="Toggle Dark / Light Mode">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <defs>
+            <mask id="pwMoonMask">
+              <rect width="24" height="24" fill="white"/>
+              <circle class="moon-cut" cx="16.2" cy="8.2" r="7.2" fill="black"/>
+            </mask>
+          </defs>
+          <circle class="sun-core" cx="12" cy="12" r="7.4" fill="currentColor" mask="url(#pwMoonMask)"/>
+          <g class="sun-rays" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="12" y1="2.2" x2="12" y2="4.4"/>
+            <line x1="12" y1="19.6" x2="12" y2="21.8"/>
+            <line x1="2.2" y1="12" x2="4.4" y2="12"/>
+            <line x1="19.6" y1="12" x2="21.8" y2="12"/>
+            <line x1="5.07" y1="5.07" x2="6.63" y2="6.63"/>
+            <line x1="17.37" y1="17.37" x2="18.93" y2="18.93"/>
+            <line x1="18.93" y1="5.07" x2="17.37" y2="6.63"/>
+            <line x1="6.63" y1="17.37" x2="5.07" y2="18.93"/>
+          </g>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="disc-main">
+    <div class="disc-header">
+      <h1 class="disc-h-en">Disclosure</h1>
+      <span class="disc-h-core" aria-label="180th Meridian">180°</span>
+      <h1 class="disc-h-zh">创作说明</h1>
+    </div>
+
+    <div class="disc-grid">
+      <div class="disc-col disc-en" lang="en">
+        <p>I used AI as a tool in the process of writing this manuscript, in much the same way as I used my computer or my eyes. Over several hundred conversational turns, I designed the scenes and core themes/ideas, and my model put meat on these bones. Unfortunately, because of my particular style of working with the model, the prose still carries the model's statistical fingerprint and will thus show up as 100% AI on tests like Pangram, which feels misleading when every beat and line was steered and revised by hand. In some ways, writing with the model was more difficult than writing on my own, but it provided a few distinct advantages that I thought significantly improved the story: it allowed me to natively write in English and Chinese simultaneously, minimizing the translation seam between languages and making the renditions as similar as possible; it helped me brainstorm and develop ideas I otherwise wouldn't have, or would have taken much longer to iterate on; and it helped refine the microscale flow of each line. While you read this story, you will have the sense of a unique voice of authorship, just like any other story — that is, it won't feel "sloppy" like some other, more careless artwork utilizing AI does. If you do feel this way, I'd love feedback.</p>
+      </div>
+      <div class="disc-col disc-zh" lang="zh-Hans">
+        <p>在撰写这部稿件的过程中，我把人工智能当作一种工具来使用，就像使用我的电脑或眼睛一样。在数百轮对话里，我搭起每一场戏的骨架与核心母题和构想，再由模型往这些骨头上填肉。遗憾的是，由于我与模型协作的独特方式，文字依然带着模型的统计指纹，因此在 Pangram 这类检测工具里会显示为 100% AI 生成——可当每一个节拍与每一行文字都是亲手掌舵、逐句修订出来的，这个数字未免太具误导性。从某些方面来说，与模型合写甚至比独自写作更费力，但它也带来了几项明显让我觉得大幅提升了这部作品的优势：它让我得以用英文与中文同步原生写作，把两种语言之间的翻译接缝压到最低，让两个版本尽可能贴近；它帮我头脑风暴，推演出许多我单靠自己绝不会想到、或者得花上久得多才能反复迭代成形的点子；它也帮我打磨了每一行文字在微观层面上的流淌感。在读这个故事的时候，你会感受到一种独特而清晰的作者声音，就像读任何其他作品一样——也就是说，它不会像某些草率使用 AI 的作品那样透着一股“敷衍味”。如果你确实有这种感觉，欢迎随时给我反馈。</p>
+      </div>
+      <div class="disc-col disc-en disc-sig-cell" lang="en">
+        <div class="disc-sig">— Igor</div>
+      </div>
+      <div class="disc-col disc-zh disc-sig-cell" lang="zh-Hans">
+        <div class="disc-sig">—— Igor</div>
+      </div>
+    </div>
+
+    <div class="disc-back">
+      <a href="/pacific-wall/">← Return to The Pacific Wall · 返回《太平洋壁垒》</a>
+    </div>
+  </main>
+
+  <div class="pw-grain"></div>
+
+  <script>
+    const modeToggleBtn = document.getElementById('modeToggleBtn');
+    let currentMode = 'dark';
+    function applyMode(mode) {
+      currentMode = mode === 'light' ? 'light' : 'dark';
+      document.body.classList.toggle('mode-light', currentMode === 'light');
+      try { localStorage.setItem('pw-theme', currentMode); } catch (_) {}
+    }
+    try {
+      const saved = localStorage.getItem('pw-theme');
+      if (saved) applyMode(saved);
+    } catch (_) {}
+    modeToggleBtn.addEventListener('click', () => applyMode(currentMode === 'dark' ? 'light' : 'dark'));
+
+    const langToggleBtn = document.getElementById('langToggleBtn');
+    let mobLang = 'en';
+    function applyMobLang(lang) {
+      mobLang = lang === 'zh' ? 'zh' : 'en';
+      document.body.classList.toggle('mob-zh', mobLang === 'zh');
+      try { sessionStorage.setItem('pw-mob-lang', mobLang); } catch (_) {}
+    }
+    try {
+      const savedLang = sessionStorage.getItem('pw-mob-lang');
+      if (savedLang) applyMobLang(savedLang);
+    } catch (_) {}
+    langToggleBtn.addEventListener('click', () => applyMobLang(mobLang === 'en' ? 'zh' : 'en'));
+  </script>
+</body>
+</html>

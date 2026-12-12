@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The Pacific Wall · 太平洋壁垒 | Igor Black</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@300;400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/pacific-base.css" />
+<style>
+  /* ============================================================
+     THE PACIFIC WALL — Dual-Mode Exhibition Edition
+     DARK MODE  = 01 · The Meridian Seam (Obsidian full-bleed living plate)
+     LIGHT MODE = 06 · Brutalist Lightwell Monograph (Bone rag-paper slabs + silent photographic diptychs)
+     ============================================================ */
+
+  /* --- Background Scrim --- */
+  .bg-scrim {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    transition: background 380ms ease;
+    background:
+      linear-gradient(90deg,
+        rgba(8, 9, 11, 0.44) 0%,
+        rgba(8, 9, 11, 0.78) 18%,
+        rgba(8, 9, 11, 0.80) 48.5%,
+        rgba(8, 9, 11, 0.80) 51.5%,
+        rgba(8, 9, 11, 0.78) 82%,
+        rgba(8, 9, 11, 0.44) 100%),
+      linear-gradient(180deg, rgba(8, 9, 11, 0.76) 0%, rgba(8, 9, 11, 0.24) 18%, rgba(8, 9, 11, 0.28) 85%, rgba(8, 9, 11, 0.78) 100%);
+  }
+  body.mode-light .bg-scrim {
+    background: rgba(10, 11, 13, 0.42);
+  }
+  body.mode-light .bg-seam {
+    display: none;
+  }
+
+  /* --- Top Telemetry Bar --- */
+  .top-bar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 45;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 11px 22px;
+    background: rgba(9, 10, 12, 0.93);
+    border-bottom: 1px solid var(--hair-light);
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    gap: 12px;
+    transition: background 240ms ease, color 240ms ease, border-color 240ms ease;
+  }
+  body.mode-light .top-bar {
+    background: rgba(239, 236, 230, 0.96);
+    color: var(--ink);
+    border-bottom-color: rgba(17, 17, 16, 0.22);
+  }
+  .top-left { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-width: 0; }
+  .top-right { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-width: 0; }
+  .top-controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .top-center {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    text-align: center;
+    color: var(--bone);
+    white-space: nowrap;
+    padding: 3px 12px;
+    line-height: 1.25;
+    border: 1px solid var(--hair-strong);
+    background: rgba(8, 9, 11, 0.9);
+    opacity: 0;
+    transform: translateY(4px) scale(1.04);
+    transition: opacity 240ms ease, transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .top-center .stamp-time { font-size: 9.5px; letter-spacing: 0.14em; }
+  .top-center .stamp-time.has-pair {
+    display: inline-grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    column-gap: 0.5em;
+  }
+  .top-center .stamp-date { font-size: 8.5px; letter-spacing: 0.16em; opacity: 0.68; }
+  .top-center .stamp-l { text-align: right; margin-right: -0.14em; }
+  .top-center .stamp-dot { text-align: center; letter-spacing: 0; }
+  .top-center .stamp-r { text-align: left; }
+  .top-bar.has-docked .top-center {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  .top-bar.hud-pulse .top-center {
+    animation: hudDockSettle 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @keyframes hudDockSettle {
+    0% { transform: scale(1.09); }
+    100% { transform: scale(1); }
+  }
+  body.mode-light .top-center {
+    color: var(--ink);
+    border-color: var(--ink);
+    background: var(--bone);
+  }
+  .home-link {
+    color: var(--bone);
+    text-decoration: none;
+    border-bottom: 1px solid var(--hair-strong);
+    padding-bottom: 1px;
+    flex-shrink: 0;
+  }
+  body.mode-light .home-link {
+    color: var(--ink);
+    border-bottom-color: var(--ink);
+  }
+  .loc-tag {
+    color: var(--muted-light);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 240ms ease, transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .top-bar.has-docked .loc-tag {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  body.mode-light .loc-tag { color: var(--muted-dark); }
+  .top-left .loc-tag { text-align: right; margin-left: auto; }
+  .top-right .loc-tag { text-align: left; margin-right: auto; font-family: var(--sans-zh); }
+
+  .pill-btn {
+    background: transparent;
+    color: var(--bone);
+    border: 1px solid var(--hair-strong);
+    padding: 5px 10px;
+    font-family: var(--mono);
+    font-size: 9.5px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 140ms ease, color 140ms ease, border-color 140ms ease;
+  }
+  .pill-btn.on, .pill-btn:hover {
+    background: var(--bone);
+    color: var(--obsidian);
+  }
+  body.mode-light .pill-btn {
+    color: var(--ink);
+    border-color: rgba(17, 17, 16, 0.45);
+  }
+  body.mode-light .pill-btn.on,
+  body.mode-light .pill-btn:hover {
+    background: var(--ink);
+    color: var(--bone);
+    border-color: var(--ink);
+  }
+
+  /* Morphing Moon <-> Sun SVG symbol toggle (Dark / 01 Seam by default) */
+  .mode-symbol-btn {
+    display: inline-grid;
+    place-items: center;
+    width: 28px;
+    height: 26px;
+    padding: 0;
+    background: transparent;
+    color: var(--bone);
+    border: 1px solid var(--hair-strong);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 160ms ease, color 160ms ease, border-color 160ms ease;
+  }
+  .mode-symbol-btn svg {
+    width: 15px;
+    height: 15px;
+    display: block;
+    overflow: visible;
+  }
+  .mode-symbol-btn .sun-core {
+    transform-origin: 12px 12px;
+    transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    transform: scale(1);
+  }
+  .mode-symbol-btn .moon-cut {
+    transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translate(0px, 0px);
+  }
+  .mode-symbol-btn .sun-rays {
+    transform-origin: 12px 12px;
+    opacity: 0;
+    transform: scale(0.35) rotate(-45deg);
+    transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1), opacity 260ms ease;
+  }
+  .mode-symbol-btn:hover {
+    background: var(--bone);
+    color: var(--obsidian);
+  }
+  body.mode-light .mode-symbol-btn {
+    color: var(--ink);
+    border-color: rgba(17, 17, 16, 0.45);
+  }
+  body.mode-light .mode-symbol-btn .sun-core {
+    transform: scale(0.62);
+  }
+  body.mode-light .mode-symbol-btn .moon-cut {
+    transform: translate(11px, -11px);
+  }
+  body.mode-light .mode-symbol-btn .sun-rays {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+  body.mode-light .mode-symbol-btn:hover {
+    background: var(--ink);
+    color: var(--bone);
+    border-color: var(--ink);
+  }
+
+  /* ============================================================
+     HERO & NON-STICKY MIRRORED CHAPTER SELECTOR
+     ============================================================ */
+  .hero-shell {
+    position: relative;
+    z-index: 10;
+  }
+  .hero-opening {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 112px 0 54px;
+    border-bottom: 1px solid var(--hair-strong);
+  }
+  .pw-united-hero h1 {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(32px, 4.8vw, 72px);
+    letter-spacing: 0.04em;
+    line-height: 1.02;
+    color: #ffffff;
+    text-shadow: 0 4px 28px rgba(0, 0, 0, 0.85);
+  }
+  .pw-united-hero .uh-zh h1 {
+    font-family: var(--serif-zh);
+    font-size: clamp(30px, 4.2vw, 62px);
+    letter-spacing: 0.12em;
+  }
+
+  .chapter-strip {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    padding: 18px 0 22px;
+    background: rgba(10, 11, 13, 0.42);
+    border-bottom: 1px solid var(--hair-light);
+  }
+  .chapter-strip button {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: var(--muted-light);
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 8px 0;
+    cursor: pointer;
+    transition: background 140ms ease, color 140ms ease;
+  }
+  .chapter-strip button .ch-en { text-align: right; padding-right: 22px; }
+  .chapter-strip button .ch-num {
+    display: grid;
+    place-items: center;
+    min-width: 34px;
+    height: 24px;
+    border: 1px solid var(--hair-strong);
+    background: rgba(8, 9, 11, 0.92);
+    font-size: 9.5px;
+    color: var(--bone);
+    transition: background 140ms ease, color 140ms ease;
+  }
+  .chapter-strip button .ch-zh {
+    text-align: left;
+    padding-left: 22px;
+    font-family: var(--sans-zh);
+    letter-spacing: 0.12em;
+  }
+  .chapter-strip button:hover { background: rgba(239, 236, 230, 0.05); color: #ffffff; }
+  .chapter-strip button.active { color: #ffffff; }
+  .chapter-strip button.active .ch-num,
+  .chapter-strip button:hover .ch-num {
+    background: var(--bone);
+    color: var(--obsidian);
+  }
+
+  /* --- LIGHT MODE (06 Lightwell) Hero Opening: matches 01's dramatic full-bleed split photography opening,
+     then transitions cleanly into the bone rag-paper mirrored chapter index & reading slabs below --- */
+  body.mode-light .hero-shell {
+    position: relative;
+    z-index: 10;
+  }
+  body.mode-light .hero-opening {
+    position: relative;
+    min-height: 70vh;
+    padding: 112px 0 54px;
+    background: linear-gradient(180deg, rgba(8, 9, 11, 0.25) 0%, rgba(8, 9, 11, 0.14) 45%, rgba(8, 9, 11, 0.68) 100%);
+    border-bottom: 1px solid rgba(239, 236, 230, 0.42);
+  }
+  body.mode-light .hero-opening::after {
+    content: '';
+    position: absolute;
+    top: 0; bottom: 0; left: 50%;
+    width: 1px;
+    background: rgba(239, 236, 230, 0.36);
+    pointer-events: none;
+  }
+  body.mode-light .chapter-strip {
+    width: calc(100% - 32px);
+    max-width: 1068px;
+    margin: 34px auto 0;
+    background: var(--bone);
+    border: 1px solid var(--ink);
+    padding: 16px 0 18px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48);
+  }
+  body.mode-light .chapter-strip button { color: var(--muted-dark); }
+  body.mode-light .chapter-strip button .ch-num {
+    background: var(--bone);
+    border-color: var(--ink);
+    color: var(--ink);
+  }
+  body.mode-light .chapter-strip button:hover {
+    background: rgba(17, 17, 16, 0.045);
+    color: var(--ink);
+  }
+  body.mode-light .chapter-strip button.active { color: var(--ink); }
+  body.mode-light .chapter-strip button.active .ch-num,
+  body.mode-light .chapter-strip button:hover .ch-num {
+    background: var(--ink);
+    color: var(--bone);
+  }
+
+  /* ============================================================
+     MANUSCRIPT BODY — DARK MODE (01 SEAM)
+     ============================================================ */
+  main {
+    position: relative;
+    z-index: 10;
+    padding-bottom: 112px;
+  }
+  .pw-scene {
+    padding: 28px 0 58px;
+    border-bottom: 1px solid var(--hair-light);
+  }
+  .pw-plate-interlude { display: none; }
+  /* Monumental Architectural Scene Header — shrinks smoothly as you scroll past and docks into the fixed top bar! */
+  .pw-scene-banner {
+    padding: 36px 0 34px;
+    overflow: visible;
+  }
+  .pw-scene-banner .sb-inner {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    transform-origin: center center;
+  }
+  .sb-left {
+    text-align: right;
+    padding: 0 clamp(16px, 2.4vw, 30px) 0 clamp(16px, 4vw, 56px);
+    font-family: var(--mono);
+    font-size: clamp(13px, 1.35vw, 18.5px);
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    line-height: 1.35;
+    color: rgba(244, 241, 235, 0.92);
+    text-transform: uppercase;
+    text-shadow: 0 2px 16px rgba(0, 0, 0, 0.8);
+  }
+  .sb-right {
+    text-align: left;
+    padding: 0 clamp(16px, 4vw, 56px) 0 clamp(16px, 2.4vw, 30px);
+    font-family: var(--serif-zh);
+    font-size: clamp(14px, 1.45vw, 20px);
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    line-height: 1.35;
+    color: rgba(244, 241, 235, 0.92);
+    text-shadow: 0 2px 16px rgba(0, 0, 0, 0.8);
+  }
+  .sb-mid {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    padding: 7px 18px;
+    border: 1px solid rgba(239, 236, 230, 0.56);
+    background: rgba(8, 9, 11, 0.92);
+    color: #ffffff;
+    font-family: var(--mono);
+    font-size: clamp(10.5px, 1vw, 13px);
+    letter-spacing: 0.16em;
+    line-height: 1.25;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .sb-mid .stamp-time.has-pair {
+    display: inline-grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    column-gap: 0.55em;
+  }
+  .sb-mid .stamp-date {
+    font-size: 0.84em;
+    letter-spacing: 0.18em;
+    opacity: 0.72;
+  }
+  .sb-mid .stamp-l { text-align: right; margin-right: -0.16em; }
+  .sb-mid .stamp-dot { text-align: center; letter-spacing: 0; }
+  .sb-mid .stamp-r { text-align: left; }
+  .pw-cell {
+    padding: 10px clamp(20px, 4.5vw, 68px);
+    font-size: clamp(15.5px, 1.22vw, 18.2px);
+    line-height: 1.76;
+    color: rgba(244, 241, 235, 0.95);
+  }
+  .pw-zh {
+    font-size: clamp(15px, 1.18vw, 17.6px);
+    line-height: 1.88;
+  }
+  .pw-row:hover {
+    background: rgba(239, 236, 230, 0.03);
+  }
+
+  /* ============================================================
+     MANUSCRIPT BODY — LIGHT MODE (06 LIGHTWELL MONOGRAPH)
+     ============================================================ */
+  body.mode-light main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px 136px;
+  }
+  body.mode-light .pw-scene {
+    padding: 0;
+    border-bottom: none;
+    margin-bottom: 54px;
+  }
+  /* Keep the enlarged shrink-and-dock scene banner in Light Mode too, crisp on bone rag-paper! */
+  body.mode-light .pw-scene-banner {
+    display: block;
+    background: var(--bone);
+    color: var(--ink);
+    border-left: 1px solid var(--ink);
+    border-right: 1px solid var(--ink);
+    padding: 30px 0 26px;
+  }
+  body.mode-light .pw-scene-banner .sb-left,
+  body.mode-light .pw-scene-banner .sb-right {
+    color: var(--ink);
+    text-shadow: none;
+  }
+  body.mode-light .pw-scene-banner .sb-mid {
+    background: var(--bone);
+    color: var(--ink);
+    border-color: var(--ink);
+  }
+
+  /* Silent Photographic Diptych / Unified Single-Plate Interlude */
+  body.mode-light .pw-plate-interlude {
+    position: relative;
+    height: clamp(210px, 34vh, 340px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid rgba(239, 236, 230, 0.42);
+    margin: 34px 0 0;
+    overflow: hidden;
+    background: #060708;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+  }
+  /* First scene already sits right below the full-bleed Panera/Yonghe hero opening, so skip repeating its diptych plate */
+  body.mode-light #sc01 .pw-plate-interlude {
+    display: none;
+  }
+  body.mode-light #sc01 {
+    margin-top: 28px;
+  }
+  body.mode-light #sc01 > .pw-united-chapter {
+    border-top: 1px solid var(--ink);
+  }
+  body.mode-light .plate-half {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+  }
+  body.mode-light .plate-half:first-child {
+    border-right: 1px solid rgba(239, 236, 230, 0.55);
+  }
+  body.mode-light .plate-half span {
+    position: absolute;
+    bottom: 12px;
+    left: 14px;
+    right: 14px;
+    font-family: var(--mono);
+    font-size: 9.5px;
+    letter-spacing: 0.15em;
+    color: var(--bone);
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.95);
+    text-transform: uppercase;
+  }
+  body.mode-light .plate-half:last-child span { text-align: right; }
+  body.mode-light .pw-plate-interlude.is-single .plate-half span { text-align: center; }
+  body.mode-light .plate-stamp {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(10, 11, 13, 0.88);
+    border: 1px solid var(--hair-strong);
+    color: var(--bone);
+    padding: 4px 10px;
+    font-family: var(--mono);
+    font-size: 9.5px;
+    letter-spacing: 0.15em;
+    white-space: nowrap;
+  }
+
+  /* Bone Rag-Paper Reading Slabs directly beneath each photographic plate */
+  body.mode-light .pw-united-chapter,
+  body.mode-light .pw-united-dateline,
+  body.mode-light .pw-row,
+  body.mode-light .pw-shared-code-wrap,
+  body.mode-light .pw-flag-emblem {
+    background: var(--bone);
+    color: var(--ink);
+    border-left: 1px solid var(--ink);
+    border-right: 1px solid var(--ink);
+  }
+  body.mode-light .pw-scene > :last-child {
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 24px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42);
+  }
+  body.mode-light .pw-united-chapter {
+    margin-bottom: 0;
+    padding: 30px 0 22px;
+  }
+  body.mode-light .pw-united-chapter::before {
+    left: 28px; right: 28px;
+    background: linear-gradient(90deg, transparent 0%, rgba(17, 17, 16, 0.28) 18%, rgba(17, 17, 16, 0.52) 50%, rgba(17, 17, 16, 0.28) 82%, transparent 100%);
+  }
+  body.mode-light .pw-united-chapter .uc-en,
+  body.mode-light .pw-united-chapter .uc-zh {
+    color: var(--ink);
+    text-shadow: none;
+  }
+  body.mode-light .pw-united-chapter .uc-core {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--bone);
+  }
+  body.mode-light .pw-united-dateline {
+    color: var(--muted-dark);
+    padding: 18px 0 14px;
+  }
+  body.mode-light .pw-united-dateline .ud-core {
+    background: var(--bone);
+    border-color: rgba(17, 17, 16, 0.4);
+    color: var(--ink);
+  }
+  body.mode-light .pw-cell {
+    padding: 11px clamp(18px, 3.6vw, 44px);
+    font-size: clamp(15px, 1.15vw, 16.5px);
+    line-height: 1.78;
+    color: var(--ink);
+    text-shadow: none;
+  }
+  body.mode-light .pw-cell.pw-en {
+    border-right: 1px solid rgba(17, 17, 16, 0.14);
+  }
+  body.mode-light .pw-zh { line-height: 1.9; }
+  body.mode-light .pw-row:hover {
+    background: #e7e3db;
+  }
+  body.mode-light .pw-cell code {
+    border-color: rgba(17, 17, 16, 0.24);
+    background: rgba(17, 17, 16, 0.06);
+    color: var(--ink);
+  }
+  body.mode-light .pw-cell .pw-terminal {
+    background: rgba(17, 17, 16, 0.055);
+    border-left-color: var(--ink);
+    color: var(--ink);
+  }
+  body.mode-light .gloss-term.speaking {
+    background: rgba(17, 17, 16, 0.14);
+  }
+  body.mode-light .pw-flag-emblem img {
+    border-color: var(--ink);
+  }
+  body.mode-light .pw-flag-emblem .flag-caption {
+    background: var(--bone);
+    border-color: rgba(17, 17, 16, 0.34);
+    color: var(--ink);
+  }
+
+  /* Mobile-only language swap button (EN <-> 中文) in top bar; hidden on desktop where both columns sit side-by-side */
+  .lang-swap-btn {
+    display: none;
+    align-items: center;
+    gap: 5px;
+    background: transparent;
+    color: var(--bone);
+    border: 1px solid var(--hair-strong);
+    padding: 4px 9px;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 140ms ease, color 140ms ease, border-color 140ms ease;
+  }
+  .lang-swap-btn .ls-sep { opacity: 0.45; }
+  .lang-swap-btn .ls-en,
+  .lang-swap-btn .ls-zh { opacity: 0.48; transition: opacity 140ms ease; }
+  .lang-swap-btn .ls-zh { font-family: var(--sans-zh); }
+  body:not(.mob-zh) .lang-swap-btn .ls-en { opacity: 1; font-weight: 500; }
+  body.mob-zh .lang-swap-btn .ls-zh { opacity: 1; font-weight: 500; }
+  body.mode-light .lang-swap-btn {
+    color: var(--ink);
+    border-color: rgba(17, 17, 16, 0.45);
+  }
+
+  @media (max-width: 980px) {
+    .pw-cell { padding: 9px clamp(14px, 2.5vw, 28px); font-size: 14.5px; line-height: 1.7; }
+    .pw-zh { font-size: 14px; line-height: 1.82; }
+    .top-bar { padding: 10px 14px; font-size: 9.5px; }
+  }
+  @media (max-width: 680px) {
+    .top-bar {
+      grid-template-columns: auto 1fr auto;
+      padding: 9px 12px;
+      gap: 8px;
+    }
+    .loc-tag, .top-center { display: none; }
+    .lang-swap-btn {
+      display: inline-flex;
+      justify-self: center;
+    }
+    .pill-btn { padding: 4px 8px; font-size: 9px; }
+
+    /* Single-column active language reading stream on mobile */
+    .pw-row { grid-template-columns: 1fr; }
+    body:not(.mob-zh) .pw-cell.pw-zh { display: none; }
+    body.mob-zh .pw-cell.pw-en { display: none; }
+    body.mode-light .pw-cell.pw-en { border-right: none; }
+    .pw-cell { padding: 10px 18px; font-size: 16px; line-height: 1.78; }
+    .pw-zh { font-size: 15.5px; line-height: 1.9; }
+    .bg-seam { display: none; }
+
+    /* Show the active language's scene plate full-width on mobile */
+    .bg-stage { grid-template-columns: 1fr; }
+    body:not(.mob-zh) .bg-stage .bg-half:last-child { display: none; }
+    body.mob-zh .bg-stage .bg-half:first-child { display: none; }
+
+    /* Compact symmetrical united headings & chapter strip on narrow phones */
+    .pw-united-hero .uh-en { padding-right: 12px; }
+    .pw-united-hero .uh-zh { padding-left: 12px; }
+    .pw-united-hero h1 { font-size: clamp(22px, 6.2vw, 32px); }
+    .pw-united-hero .uh-zh h1 { font-size: clamp(20px, 5.6vw, 30px); }
+    .pw-united-hero .uh-core { width: 42px; height: 42px; font-size: 9px; }
+    .pw-united-chapter .uc-en { font-size: clamp(18px, 5vw, 24px); padding: 0 12px 0 14px; }
+    .pw-united-chapter .uc-zh { font-size: clamp(18px, 5vw, 24px); padding: 0 14px 0 12px; }
+    .pw-united-chapter .uc-core { min-width: 32px; height: 32px; font-size: 10px; }
+    .chapter-strip button { font-size: 9.5px; letter-spacing: 0.1em; }
+    .chapter-strip button .ch-en { padding-right: 12px; }
+    .chapter-strip button .ch-zh { padding-left: 12px; }
+    .pw-scene-banner { padding: 20px 0 18px; }
+    .sb-left { padding: 0 10px 0 12px; font-size: 11px; letter-spacing: 0.08em; }
+    .sb-right { padding: 0 12px 0 10px; font-size: 11.5px; letter-spacing: 0.06em; }
+    .sb-mid { padding: 4px 8px; font-size: 8.5px; letter-spacing: 0.1em; }
+    .pw-united-dateline { font-size: 9px; }
+    .pw-united-dateline .ud-en { padding: 0 10px 0 12px; }
+    .pw-united-dateline .ud-zh { padding: 0 12px 0 10px; }
+  }
+
+  /* ============================================================
+     CLOSING EPIGRAPH (Standalone Architectural Coda)
+     ============================================================ */
+  .pw-epigraph-section {
+    position: relative;
+    z-index: 10;
+    min-height: 76vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(72px, 12vh, 132px) 0 clamp(64px, 10vh, 110px);
+    background: linear-gradient(180deg, rgba(6, 7, 9, 0.92) 0%, rgba(5, 6, 8, 0.98) 28%, rgba(5, 6, 8, 1) 100%);
+    border-top: 1px solid var(--hair-strong);
+  }
+  .pw-epigraph-mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: clamp(36px, 6vh, 64px);
+    font-family: var(--mono);
+    font-size: 9.5px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(239, 236, 230, 0.48);
+  }
+  .pw-epigraph-mark::before,
+  .pw-epigraph-mark::after {
+    content: '';
+    width: clamp(36px, 8vw, 96px);
+    height: 1px;
+    background: rgba(239, 236, 230, 0.22);
+  }
+  .pw-epigraph-grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: min(980px, 64vw);
+    width: 100%;
+    margin: 0 auto;
+    align-items: stretch;
+  }
+  .pw-epigraph-grid::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 1px;
+    background: rgba(239, 236, 230, 0.16);
+    pointer-events: none;
+  }
+  .pw-epigraph-col {
+    padding: 12px clamp(24px, 3.6vw, 52px);
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .pw-epigraph-en {
+    font-family: var(--serif-en);
+    font-size: clamp(16px, 1.32vw, 19px);
+    line-height: 1.82;
+    font-style: italic;
+    color: rgba(239, 236, 230, 0.9);
+  }
+  .pw-epigraph-zh {
+    font-family: var(--serif-zh);
+    font-size: clamp(15px, 1.22vw, 17.6px);
+    line-height: 1.94;
+    letter-spacing: 0.03em;
+    color: rgba(239, 236, 230, 0.88);
+  }
+  .pw-epigraph-en em {
+    font-style: normal;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: rgba(239, 236, 230, 0.35);
+  }
+  .pw-epigraph-en strong,
+  .pw-epigraph-zh strong {
+    font-weight: 600;
+    color: #ffffff;
+  }
+  .pw-epigraph-attrib-cell {
+    justify-content: flex-start;
+  }
+  .pw-epigraph-attrib {
+    margin-top: 1.4em;
+    padding-top: 1.2em;
+    border-top: 1px solid rgba(239, 236, 230, 0.14);
+    font-family: var(--mono);
+    font-style: normal;
+    font-size: 11px;
+    line-height: 1.65;
+    letter-spacing: 0.08em;
+    color: rgba(239, 236, 230, 0.56);
+  }
+  .pw-epigraph-zh .pw-epigraph-attrib {
+    font-family: var(--sans-zh);
+    font-size: 12px;
+    letter-spacing: 0.06em;
+  }
+  .pw-epigraph-attrib cite {
+    font-style: italic;
+    color: rgba(239, 236, 230, 0.72);
+  }
+  .pw-epigraph-zh .pw-epigraph-attrib cite {
+    font-style: normal;
+  }
+  .pw-epigraph-fin {
+    margin-top: clamp(48px, 8vh, 84px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+  .pw-epigraph-fin span {
+    display: inline-grid;
+    place-items: center;
+    padding: 5px 14px;
+    border: 1px solid rgba(239, 236, 230, 0.24);
+    font-family: var(--mono);
+    font-size: 9.5px;
+    letter-spacing: 0.24em;
+    color: rgba(239, 236, 230, 0.45);
+  }
+  .pw-epigraph-disc {
+    font-family: var(--mono);
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: rgba(239, 236, 230, 0.42);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(239, 236, 230, 0.2);
+    padding-bottom: 2px;
+    transition: color 150ms ease, border-color 150ms ease;
+  }
+  .pw-epigraph-disc:hover {
+    color: var(--bone);
+    border-bottom-color: var(--bone);
+  }
+  body.mode-light .pw-epigraph-disc {
+    color: rgba(17, 17, 16, 0.48);
+    border-bottom-color: rgba(17, 17, 16, 0.24);
+  }
+  body.mode-light .pw-epigraph-disc:hover {
+    color: var(--ink);
+    border-bottom-color: var(--ink);
+  }
+
+  body.mode-light .pw-epigraph-section {
+    background: linear-gradient(180deg, rgba(246, 244, 239, 0.96) 0%, #f6f4ef 100%);
+    border-top-color: rgba(17, 17, 16, 0.22);
+  }
+  body.mode-light .pw-epigraph-mark {
+    color: rgba(17, 17, 16, 0.52);
+  }
+  body.mode-light .pw-epigraph-mark::before,
+  body.mode-light .pw-epigraph-mark::after {
+    background: rgba(17, 17, 16, 0.2);
+  }
+  body.mode-light .pw-epigraph-grid::after {
+    background: rgba(17, 17, 16, 0.16);
+  }
+  body.mode-light .pw-epigraph-en {
+    color: rgba(17, 17, 16, 0.9);
+  }
+  body.mode-light .pw-epigraph-zh {
+    color: rgba(17, 17, 16, 0.88);
+  }
+  body.mode-light .pw-epigraph-en em {
+    text-decoration-color: rgba(17, 17, 16, 0.35);
+  }
+  body.mode-light .pw-epigraph-en strong,
+  body.mode-light .pw-epigraph-zh strong {
+    color: #111110;
+  }
+  body.mode-light .pw-epigraph-attrib {
+    border-top-color: rgba(17, 17, 16, 0.14);
+    color: rgba(17, 17, 16, 0.58);
+  }
+  body.mode-light .pw-epigraph-attrib cite {
+    color: rgba(17, 17, 16, 0.78);
+  }
+  body.mode-light .pw-epigraph-fin span {
+    border-color: rgba(17, 17, 16, 0.25);
+    color: rgba(17, 17, 16, 0.48);
+  }
+  @media (max-width: 680px) {
+    .pw-epigraph-grid { grid-template-columns: 1fr; max-width: 100%; }
+    .pw-epigraph-grid::after { display: none; }
+    .pw-epigraph-col { padding: 0 22px; }
+    .pw-epigraph-en { text-align: left; }
+    body:not(.mob-zh) .pw-epigraph-zh { display: none; }
+    body.mob-zh .pw-epigraph-en { display: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="bg-stage">
+    <div class="bg-half"><div class="bg-layer" id="bgLeftA"></div><div class="bg-layer" id="bgLeftB"></div></div>
+    <div class="bg-half"><div class="bg-layer" id="bgRightA"></div><div class="bg-layer" id="bgRightB"></div></div>
+  </div>
+  <div class="bg-scrim"></div>
+  <div class="bg-seam"></div>
+
+  <header class="top-bar">
+    <div class="top-left">
+      <a class="home-link" href="/">← IGOR.BLACK</a>
+      <span class="loc-tag" id="hudLeftLoc">CRYSTAL CITY PANERA · ARLINGTON, VA</span>
+    </div>
+    <div class="top-center" id="hudUtc"><span class="stamp-time">16:58 UTC</span><span class="stamp-date">DECEMBER 11, 2029</span></div>
+    <button type="button" id="langToggleBtn" class="lang-swap-btn" aria-label="Swap between English and Chinese" title="Swap English / 中文">
+      <span class="ls-en">EN</span><span class="ls-sep">⇄</span><span class="ls-zh">中文</span>
+    </button>
+    <div class="top-right">
+      <span class="loc-tag" id="hudRightLoc">永和大王 · 北京海淀学院路</span>
+      <div class="top-controls">
+        <button type="button" id="modeToggleBtn" class="mode-symbol-btn" aria-label="Toggle dark and light mode" title="Toggle Dark (Meridian Seam) / Light (Lightwell)">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <defs>
+              <mask id="pwMoonMask">
+                <rect width="24" height="24" fill="white"/>
+                <circle class="moon-cut" cx="16.2" cy="8.2" r="7.2" fill="black"/>
+              </mask>
+            </defs>
+            <circle class="sun-core" cx="12" cy="12" r="7.4" fill="currentColor" mask="url(#pwMoonMask)"/>
+            <g class="sun-rays" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <line x1="12" y1="2.2" x2="12" y2="4.4"/>
+              <line x1="12" y1="19.6" x2="12" y2="21.8"/>
+              <line x1="2.2" y1="12" x2="4.4" y2="12"/>
+              <line x1="19.6" y1="12" x2="21.8" y2="12"/>
+              <line x1="5.07" y1="5.07" x2="6.63" y2="6.63"/>
+              <line x1="17.37" y1="17.37" x2="18.93" y2="18.93"/>
+              <line x1="18.93" y1="5.07" x2="17.37" y2="6.63"/>
+              <line x1="6.63" y1="17.37" x2="5.07" y2="18.93"/>
+            </g>
+          </svg>
+        </button>
+        <button class="pill-btn" id="pwAudioBtn">AMBIANCE</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="hero-shell">
+    <section class="hero-opening">
+      <div class="pw-united-hero">
+        <div class="uh-en">
+          <h1>The Pacific Wall</h1>
+        </div>
+        <div class="uh-core" aria-label="180th Meridian">180°</div>
+        <div class="uh-zh">
+          <h1>太平洋壁垒</h1>
+        </div>
+      </div>
+    </section>
+
+    <nav class="chapter-strip" data-auto-chapters="true" aria-label="Chapters"></nav>
+  </div>
+
+  <main id="manuscriptRoot"></main>
+
+  <section class="pw-epigraph-section" id="epigraph" aria-label="Closing Epigraph">
+    <div class="pw-epigraph-mark"><span>c. 300 BCE · 180° · 1968</span></div>
+    <div class="pw-epigraph-grid">
+      <div class="pw-epigraph-col pw-epigraph-en" lang="en">
+        <p>“You cannot speak of the ocean to a well-frog, for it is bound by its space. You cannot speak of ice to a summer insect, for it is bound by its season. You cannot speak of the wider world to a narrow scholar, for he is bound by his schooling.</p>
+      </div>
+      <div class="pw-epigraph-col pw-epigraph-zh" lang="zh-Hans">
+        <p>“首先，你会因为接触到这些新信息而感到兴奋——那么多！太不可思议了！——突然全都摆在你面前。但紧接着，几乎同样快地，你会觉得自己像个傻瓜，因为你过去这么多年来一直在研究、写作、谈论这些议题，批评和分析历任总统的决策，却根本不知道这些信息的存在……</p>
+      </div>
+      <div class="pw-epigraph-col pw-epigraph-en" lang="en">
+        <p>Now you have come out from between your narrow banks and seen the great ocean; thus you know your own smallness, and now it is possible to speak with you of the larger order.”</p>
+      </div>
+      <div class="pw-epigraph-col pw-epigraph-zh" lang="zh-Hans">
+        <p>你会觉得自己像个傻瓜，这种感觉会持续大约两周。然后，当你开始每天阅读这些情报输入，习惯了使用相当于整座图书馆的隐秘信息之后……你会忘掉自己曾经没有过这些信息，你只会意识到现在你拥有它们，而大多数人没有……于是，所有那些<strong>其他人</strong>，就都成了傻瓜。”</p>
+      </div>
+      <div class="pw-epigraph-col pw-epigraph-en pw-epigraph-attrib-cell" lang="en">
+        <footer class="pw-epigraph-attrib">
+          — <strong>Zhuangzi</strong> (c. 300 BCE),<br/>
+          <cite>Autumn Floods</cite> (秋水)
+        </footer>
+      </div>
+      <div class="pw-epigraph-col pw-epigraph-zh pw-epigraph-attrib-cell" lang="zh-Hans">
+        <footer class="pw-epigraph-attrib">
+          —— <strong>丹尼尔·埃尔斯伯格</strong> 致 <strong>亨利·基辛格</strong>（1968 年），<br/>
+          <cite>《秘密：越南与五角大楼文件回忆录》</cite>
+        </footer>
+      </div>
+    </div>
+    <div class="pw-epigraph-fin">
+      <span>18:14 UTC · 终</span>
+      <a class="pw-epigraph-disc" href="disclosure/">Disclosure · 创作说明</a>
+    </div>
+  </section>
+
+  <div class="pw-grain"></div>
+
+  <script src="js/pacific-engine.js"></script>
+  <script>
+    // Mode controller: Dark = 01 Seam | Light = 06 Lightwell (preserves exact reading anchor & live audio!)
+    const modeToggleBtn = document.getElementById('modeToggleBtn');
+    let currentMode = 'dark';
+
+    function findAnchorRow() {
+      const targetY = window.innerHeight * 0.28;
+      let best = null, bestDist = Infinity;
+      document.querySelectorAll('[data-row]').forEach((el) => {
+        const top = el.getBoundingClientRect().top;
+        const d = Math.abs(top - targetY);
+        if (d < bestDist) { bestDist = d; best = { el, offset: top }; }
+      });
+      return best;
+    }
+
+    function applyMode(mode, preserveScroll = false) {
+      const anchor = preserveScroll && window.scrollY > 180 ? findAnchorRow() : null;
+      currentMode = mode === 'light' ? 'light' : 'dark';
+      const isLight = currentMode === 'light';
+      document.body.classList.toggle('mode-light', isLight);
+      modeToggleBtn.setAttribute('aria-pressed', String(isLight));
+      modeToggleBtn.title = isLight ? 'Switch to Dark (Meridian Seam)' : 'Switch to Light (Lightwell)';
+      try { localStorage.setItem('pw-theme', currentMode); } catch (_) {}
+      if (anchor) {
+        requestAnimationFrame(() => {
+          const newTop = anchor.el.getBoundingClientRect().top;
+          window.scrollBy(0, newTop - anchor.offset);
+        });
+      }
+    }
+
+    // Dark (01 Seam) by default on load unless ?mode=light is explicitly requested
+    const params = new URLSearchParams(window.location.search);
+    const initialMode = params.get('mode') === 'light' ? 'light' : 'dark';
+    applyMode(initialMode, false);
+
+    modeToggleBtn.addEventListener('click', () => {
+      applyMode(currentMode === 'dark' ? 'light' : 'dark', true);
+    });
+
+    // Mobile language swapper (EN <-> 中文) preserving exact visible paragraph row
+    const langToggleBtn = document.getElementById('langToggleBtn');
+    let mobLang = 'en';
+    function applyMobLang(lang, preserveScroll = false) {
+      const anchor = preserveScroll && window.scrollY > 120 ? findAnchorRow() : null;
+      mobLang = lang === 'zh' ? 'zh' : 'en';
+      document.body.classList.toggle('mob-zh', mobLang === 'zh');
+      langToggleBtn.setAttribute('aria-pressed', String(mobLang === 'zh'));
+      try { sessionStorage.setItem('pw-mob-lang', mobLang); } catch (_) {}
+      if (anchor) {
+        requestAnimationFrame(() => {
+          const newTop = anchor.el.getBoundingClientRect().top;
+          window.scrollBy(0, newTop - anchor.offset);
+        });
+      }
+    }
+    try {
+      const savedLang = sessionStorage.getItem('pw-mob-lang');
+      if (savedLang) applyMobLang(savedLang, false);
+    } catch (_) {}
+    langToggleBtn.addEventListener('click', () => {
+      applyMobLang(mobLang === 'en' ? 'zh' : 'en', true);
+    });
+
+    initPacificWall({
+      version: 'v1',
+      showSceneHeaders: true,
+      showPlateInterludes: true,
+      unitedHeadings: true,
+      hideInlineDatelines: true,
+      dockSceneHeaders: true,
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg viewBox="0 0 300 180" xmlns="http://www.w3.org/2000/svg">
+  <title>The Pacific Standard (太平洋旗)</title>
+  <!-- Hoist (Navy), Central Seam (White), Fly (Crimson) -->
+  <rect x="0" y="0" width="144" height="180" fill="#0B1F3A"/>
+  <rect x="144" y="0" width="12" height="180" fill="#F4F5F7"/>
+  <rect x="156" y="0" width="144" height="180" fill="#B81D24"/>
+  <!-- Central Interlocking Disc -->
+  <circle cx="150" cy="90" r="54" fill="#F4F5F7"/>
+  <path d="M 150,42 A 48,48 0 0,0 150,138 A 24,24 0 0,0 150,90 A 24,24 0 0,1 150,42 Z" fill="#B81D24"/>
+  <path d="M 150,42 A 48,48 0 0,1 150,138 A 24,24 0 0,1 150,90 A 24,24 0 0,0 150,42 Z" fill="#0B1F3A"/>
+  <!-- Gold Star (Top) & White Star (Bottom) -->
+  <polygon points="150.00,57.50 151.91,63.37 158.08,63.37 153.09,67.00 155.00,72.88 150.00,69.25 145.00,72.88 146.91,67.00 141.92,63.37 148.09,63.37" fill="#D4AF37"/>
+  <polygon points="150.00,105.50 151.91,111.37 158.08,111.37 153.09,115.00 155.00,120.88 150.00,117.25 145.00,120.88 146.91,115.00 141.92,111.37 148.09,111.37" fill="#F4F5F7"/>
+</svg>
