@@ -316,62 +316,62 @@ The reply appeared as though it had been waiting.
 
 **13:30 UTC (08:30 AM EST) -- Eisenhower Executive Office Building, Washington, D.C.**
 
-The conference room was overheated, thick with damp wool and burned carafe coffee. Everyone around the long table wore the ash-gray look of officials who had been staring since two in the morning at spreadsheets they refused to accept.
+The conference room was overheated, thick with damp wool and burned carafe coffee. Around the long table, jackets were draped over chair backs, ties hung loose, and the same printouts had been passed back and forth since two in the morning.
 
 Analyst Halvorsen sat in the second ring of chairs against the mahogany paneling, hands folded in her lap. Secret Service had emptied her pockets at the door. The black hardware key that had opened the beacon relay had already been bagged and sent to Fort Meade, where forensic technicians found nothing on the flash chip but zeroes. They hadn't charged her yet, chiefly because nobody else in the room had actually read all 400 pages of the leaked archive.
 
-At the table, the Deputy Secretary of Defense tapped a tabbed executive summary with a Montblanc pen.
+At the table, the Deputy Secretary of Defense slapped his Montblanc pen hard against the mahogany, making the water glasses jump.
 
-"They want Kadena left intact," he said, his voice tight. "Not cratered. Not stripped. Runways swept, drydocks flooded, Seventh Fleet pulled back east of the 180th Meridian, and a thirty-six-month handover of 台湾 [Táiwān]. While Chinese fellows walk through the front gate at Sandia."
+"They want Kadena left intact!" he barked, leaning halfway across the table. "Not cratered, not stripped—runways swept, drydocks flooded, Seventh Fleet shoved east of the 180th Meridian, and a thirty-six-month handover of 台湾 [Táiwān]. While Chinese fellows stroll through the front gate at Sandia! Are we seriously sitting here discussing this?"
 
-"Turn to page eleven, General," the Under Secretary of the Treasury cut in without looking up from her tablet. "They hand over every Belt and Road port in Latin America on the exact same terms, lift every rare-earth quota, and lock TSMC's Hsinchu and Kaohsiung fabs into a joint compute authority at half market price. Plus 400 gigawatts of modular nuclear to keep our datacenters from blacking out the Midwest."
+"Turn to page eleven, General, and stop yelling in my ear," the Under Secretary of the Treasury shot back, talking straight over him without lifting her eyes from her tablet. "They hand over every Belt and Road port in Latin America on the exact same terms, lift every rare-earth quota, and lock TSMC's Hsinchu and Kaohsiung fabs into a joint compute authority at half market price. Plus 400 gigawatts of modular nuclear so our datacenters don't black out the Midwest."
 
-"For fifteen percent of our statutory sovereignty," Defense snapped. "Visa-free engineering passes. 深圳 [Shēnzhèn] cameras wired into Baltimore's Flock feeds. Mandatory Mandarin in public high schools by 2033? Congress will burn this building down."
+"At the cost of fifteen percent of our fucking statutory sovereignty!" Defense roared, his face going dark red as two aides flinched behind him. "Visa-free engineering passes! 深圳 [Shēnzhèn] cameras wired into Baltimore's Flock feeds! Mandatory Mandarin in public high schools by 2033?! Congress will burn this building to the ground!"
 
-"Not if the bond market beats them to it," Treasury said, sliding her tablet down the polished wood so the Fed's Q3 2030 long-bond auction curve faced him. "We ran their 2032 stress test on our own models at three this morning. Their parameters are tighter than ours. Every voter with a 401(k) watched the 18:14 beacon verify — they know this isn't a guess. If we don't park $3 trillion in distressed debt inside their clearinghouse before Q3 2030, the long-bond auctions fail. Sign it, and thirty-year mortgages drop from 8% to 4% before November."
+"Not if the bond market beats them to it!" Treasury snapped, shoving her tablet hard down the polished wood so it skidded to a stop against his knuckles, the Fed's Q3 2030 long-bond auction curve glowing bright red. "We ran their 2032 stress test on our own models at three this morning. Their parameters are tighter than ours. Every voter with a 401(k) watched the 18:14 beacon verify — they know this isn't a guess. If we don't park $3 trillion in distressed debt inside their clearinghouse before Q3 2030, the long-bond auctions fail. Sign it, and thirty-year mortgages drop from 8% to 4% before November!"
 
 The table fell so quiet a pin dropping could be heard. Somewhere down the corridor, a printer jammed and beeped.
 
 "And don't lose sleep over the Mandarin, General," Treasury added, tapping her screen dark. "Half the Senate already has its kids in immersion preschools in Bethesda."
 
-"Forget the treaty," the White House Chief of Staff cut in, his eyes bloodshot. "We have the containment blueprints in the dump. Classify the whole archive, build the ring at Sandia, and tell Beijing to go to hell."
+"To hell with the treaty!" the White House Chief of Staff slammed his palm on the arm of his chair, his eyes bloodshot. "We've got the containment blueprints sitting right here in the dump! Classify the whole damn archive, build the ring at Sandia ourselves, and tell Beijing to go to hell!"
 
-"We can't," the NSA Director shot back from the far end of the table. "The physics checks out, and the phase-lock calibration module is missing, encrypted behind a two-of-two multi-signature key. It's not on the token Halvorsen turned in, and it's not in the repo. Without the people holding both halves, those blueprints are a trillion-dollar paperweight."
+"We can't, Greg!" the NSA Director shouted back from the far end of the table, throwing up both hands. "The physics checks out, and the phase-lock calibration module is missing, encrypted behind a two-of-two multi-signature key. It's not on the token Halvorsen turned in, and it's not in the repo. Without the people holding both halves, those blueprints are a trillion-dollar paperweight!"
 
-"They didn't hide," Halvorsen said from the back row. Every head turned toward the paneling. She kept her tone flat. "Appendix, page six. Two street addresses, one in Alexandria and one in Beijing. They're waiting for pickup."
+"They didn't hide," Halvorsen said from the back row, her voice completely flat against the ringing silence. Every flushed face turned toward the paneling. "Appendix, page six. Two street addresses, one in Alexandria and one in Beijing. They're waiting for pickup."
 
 ---
 
 <!-- scene: sc08 -->
 **13:30 UTC (09:30 PM CST) -- Ministry of Industry and Information Technology Annex, Beijing**
 
-In a windowless briefing room off West Chang'an Avenue, the air hung heavy with green tea and stale cigarette smoke drifting in from the hallway.
+In a windowless briefing room off West Chang'an Avenue, nobody raised their voice. The air hung heavy with green tea and stale cigarette smoke drifting in from the hallway, and every sentence landed with the polite, poisoned softness of men who had spent thirty years surviving committee meetings.
 
 林 [Lín] sat in the corner chair with a blank legal pad on his knee. At dawn two officers from 国安 [Guó'ān: Ministry of State Security] had confiscated his hardware key. An hour later their laboratory confirmed the flash memory had self-zeroed right after the `18:15` beacon round.
 
-Near the head of the table, a senior PLA strategist tapped his bound Chinese copy of the treaty. "Thirty-six months, completing the integration of 台湾 [Táiwān] without losing a single soldier or arrow," he said. "Seventh Fleet east of the 180th Meridian, Entity List dead on Day One, unrestricted EUV lithography. We have waited for this inflection point since 1949."
+Near the head of the table, a senior PLA strategist rested two fingers on his bound Chinese copy of the treaty. "Thirty-six months, completing the integration of 台湾 [Táiwān] without losing a single soldier or arrow," he murmured, almost conversational. "Seventh Fleet east of the 180th Meridian, Entity List dead on Day One, unrestricted EUV lithography. One does not turn away an inflection point we have waited for since 1949."
 
-"And look what they're taking out the back door," a 发改委 [Fāgǎiwěi: National Development and Reform Commission] Vice Minister shot back, throwing a printed sheet across the felt. "Wall Street voting seats on the State Grid. Six Latin American deep-water ports handed over with the cranes still bolted down. American nuclear-surety inspectors walking into 绵阳 [Miányáng]. When we can clearly outlast them, why the hell would we sign?"
+"A generous gift," a 发改委 [Fāgǎiwěi: National Development and Reform Commission] Vice Minister replied, sliding a single printed sheet across the green baize without looking up. "And the general has of course reviewed the pricing annex? Wall Street voting seats on the State Grid. Six Latin American deep-water ports handed over with the cranes still bolted down. American nuclear-surety inspectors walking into 绵阳 [Miányáng]. Some comrades might wonder why we are paying tribute when time is already on our side."
 
-"Because we can't outlast them," the Vice Minister of Finance said, cutting across him.
+The Vice Minister of Finance set his teacup down with a faint ceramic click. "Time is no longer on our side, Vice Minister."
 
-The room went dead still. He angled his tablet toward the uniforms. "We checked their economic annex against our own provincial ledgers this morning. Secondary sanctions lock in 2031, our export engine stalls, and by late 2032 six inland provinces default on their 地方融资平台 [dìfāng róngzī píngtái: Local Government Financing Vehicles]. Not developer bonds. Civil-servant payrolls and municipal pensions."
+Nobody interrupted. He turned his tablet slowly toward the uniforms. "This morning we reconciled their economic annex against our internal provincial ledgers. Secondary sanctions lock in 2031, the export surplus stalls, and by late 2032 six inland provinces default on their 地方融资平台 [dìfāng róngzī píngtái: Local Government Financing Vehicles]. Not developer bonds. Civil-servant payrolls and municipal pensions."
 
-The PLA strategist pressed his lips thin. "Domestic austerity, we can swallow the bitterness."
+The PLA strategist offered a thin, practiced smile. "Domestic austerity, we can swallow the bitterness."
 
-"Line forty-two," Finance said, tapping the glass. "In Timeline Alpha, the 2033 bank runs force a diversionary move on 台湾 [Táiwān] in 2034. The Americans don't contest the Strait; they seal Malacca. Ninety days with no energy or fertilizer ships entering port. Before a single cruiser crosses the median line, we suffocate."
+"Line forty-two," Finance said, his voice dropping even lower. "In Timeline Alpha, the 2033 bank runs compel a diversionary move on 台湾 [Táiwān] in 2034. The Americans do not contest the Strait; they seal Malacca. Ninety days with no energy or fertilizer ships entering port. Before a single cruiser crosses the median line, the country suffocates."
 
-"Then we simply don't move on 台湾 [Táiwān] in 2034."
+"Then we simply exercise restraint in 2034," the strategist said mildly.
 
-"With six provinces missing police payrolls, regional bank runs spreading from Henan to Sichuan, and the stability budget itself bouncing?" Finance said coldly. "You don't get to sit still, General. Either you give the country an external crisis and suffocate in Malacca, or the center cracks from the inside."
+"With six provinces missing police payrolls, regional bank runs spreading from Henan to Sichuan, and the stability budget itself bouncing?" Finance folded his hands over the tablet. "You will not be permitted to sit still, General. Either the center offers an external crisis and suffocates in Malacca, or it fractures from the inside."
 
-He turned the tablet back toward himself. "The Pacific Settlement Bank lets us park $3 trillion in provincial debt inside a joint dollar-yuan clearinghouse, reopens the American market at zero tariff, and settles 台湾 [Táiwān] without triggering a blockade. The cutoff is Q3 2030."
+He slid the tablet back beside his cup. "The Pacific Settlement Bank parks $3 trillion in provincial debt inside a joint dollar-yuan clearinghouse, reopens the American market at zero tariff, and settles 台湾 [Táiwān] without triggering a blockade. The window closes in Q3 2030."
 
-"And the coils?" the strategist asked, his voice dropping.
+"And the coils?" the strategist asked, barely above a whisper.
 
-"Two-of-two lock," a 国安 [Guó'ān: State Security] deputy director said from the door. "Useless without Virginia's half."
+"Two-of-two lock," a 国安 [Guó'ān: State Security] deputy director said from the door, his tone flat as slate. "Useless without Virginia's half."
 
-"Even with both keys, we can't wind the superconducting coils without ASML's high-NA tools," 林 [Lín] said from the corner. Every uniform turned toward him. "Appendix B, section nine. And page six lists an address two kilometers north of Xueyuan Road. She's waiting for pickup."
+"Even with both keys, we can't wind the superconducting coils without ASML's high-NA tools," 林 [Lín] said from the corner, plain and unadorned, cutting straight through the room's careful courtesy. Every head turned toward him. "Appendix B, section nine. And page six lists an address two kilometers north of Xueyuan Road. She's waiting for pickup."
 
 In the corner, 林 [Lín] looked back down at his pad, wrote *Q3 2030* in the margin, and underlined it twice.
 
@@ -532,13 +532,13 @@ The 301 Hospital forensic team had already handed the 国安 [Guó'ān] deputy d
 
 At nine in the morning local time, against a bright, bleached trade-wind sky, the Pacific Standard rose for the first time.
 
-Halvorsen sat on a folding chair in the fourth row of the staff enclosure, her laminated JointCon security badge tapping lightly against her collarbone in the sea wind. Fifty yards away, before a row of broadcast cameras, the President of the United States shook hands with the Chinese Premier.
+Halvorsen sat on a folding chair in the fourth row of the staff enclosure, her laminated JointCon security badge tapping lightly against her collarbone in the sea wind. Fifty yards away, before a row of broadcast cameras, the President of the United States and the Chinese Premier signed the leather-bound preliminary accord and shook hands — not the final 400-page treaty, which still faced two years of ratification and deep-bedrock verification before the Five Directorates became permanent, but the provisional framework that opened the zero-tariff corridor and unlocked the Settlement Bank's first liquidity tranche.
 
 The American President had spent fifteen years in the Senate and at State building his career on China containment — dark-haired, razor-pressed, eternally rehearsed, carrying himself with the smooth, pliable poise of a man who had never met a conviction he couldn't pivot out of by Tuesday. He had won in 2028 promising "adult management" after the clamor of the twenties, inheriting his predecessors' expanded executive machinery while shedding the noisy campaign rallies. When the Federal Reserve's Q3 2030 Treasury-auction models landed on his desk, the lifelong China hawk looked at the numbers, cleared his throat, and discovered he had believed in Pacific integration all along. Congress, watching the markets dramatically yelp every time a senator threatened to vote no, cleared the preliminary authorization through both chambers in two weeks.
 
 Back on the American mainland, the old Trumpists were already burning his effigy on cable news outside the federal courthouse in Phoenix and the statehouse in Lansing, crowds raising faded 2024 banners beside hand-lettered cardboard signs. Most of the country didn't join them: thirty-year mortgage rates had already dropped from 8% to 5% since March and were still falling, and the first $15,000 union-assembled Chinese EVs were rolling off Ohio lines. A public already used to Axon drones arriving at 911 calls before the cops, Anduril surveillance towers moved from the southern border onto interstate medians, and Clearview facial scans at routine traffic stops barely blinked when Baltimore's pilot batch of 深圳 [Shēnzhèn]-licensed municipal policing cameras went live three days ahead of schedule.
 
-Because neither protocol office would yield the first speaking order, both leaders stepped to twin podiums on opposite ends of the dais and began speaking on the same beat into separate broadcast feeds. On the right, the Chinese Premier delivered six minutes of measured Mandarin on "mutual respect across the 180th Meridian" and "the peaceful return of 台湾 [Táiwān] to the motherland." On the left, the American President didn't let the word 台湾 [Táiwān] cross his lips once; he spoke only of $3 trillion in sovereign debt stabilization, 60,000 union jobs along the Northeast rail corridor, 400 gigawatts of new grid power, and six turnkey deep-water ports in Latin America. From the fourth row, the two victory speeches bled across each other in the trade wind, each speaking its own words to its own side of the ocean.
+Because neither protocol office would yield the first speaking order, both leaders stepped to twin podiums on opposite ends of the dais and began speaking on the same beat into separate broadcast feeds. On the right, the Chinese Premier delivered six minutes of measured Mandarin on "mutual respect across the 180th Meridian" and "the peaceful return of 台湾 [Táiwān] to the motherland." On the left, the American President didn't let the word 台湾 [Táiwān] cross his lips once; he spoke only of $3 trillion in sovereign debt stabilization, 60,000 union jobs along the Northeast rail corridor, 400 gigawatts of new grid power, and six turnkey deep-water ports in Latin America. From the fourth row, the two victory speeches bled across each other in the trade wind — both leaders already selling a provisional framework as if final ratification were a formality.
 
 When the anthems ended, the two delegations applauded at slightly staggered tempos and filed down opposite sides of the stage.
 
@@ -559,7 +559,7 @@ Half a globe away, the Lt. Col. watched the same replay on a wall-mounted screen
 
 `[MY]: A fitting name for the whole sordid affair. Once they pull the thread tight, neither side will breathe on its own again.`
 
-On the muted mess-hall screen, both presidents shook hands beneath the pale-gold stripe while the honor guard lowered the ropes. The channel blinked.
+On the muted mess-hall screen, both leaders shook hands beneath the pale-gold stripe while the honor guard lowered the ropes. The channel blinked.
 
 `[0K]: The zero-tariff corridor opens in ninety days. You will both need hands inside your yards you can trust.`
 
