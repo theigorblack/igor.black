@@ -123,7 +123,7 @@ Halvorsen felt her heartbeat knocking against her throat. She typed back.
 
 `[US_01]: Analyst Halvorsen. BIS. Who is this?`
 
-`[CN_01]: Analyst Lin. MIIT. Look at Zhihu and GitHub -- physicists at Tsinghua and Stanford are already verifying the math in /coils. My director is roaring over the phone for a network cut in Beijing.`
+`[CN_01]: Analyst Lin. MIIT. Look at Zhihu and GitHub. Physicists at Tsinghua and Stanford are already verifying the math in /coils. My director is roaring over the phone for a network cut in Beijing.`
 
 `[US_01]: Worse on my side. They just blackholed every public beacon mirror. 503 across the board. If nobody sees the 18:14:00 round, both our governments can bury this whole affair.`
 
